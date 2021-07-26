@@ -1,4 +1,4 @@
-# Besoins
+## Besoins
 
 Le client a besoin d'un service Web qui héberge 3 sites : 
 
@@ -6,3 +6,23 @@ Le client a besoin d'un service Web qui héberge 3 sites :
 - le site dynamique (PHP/MySQL) réservé aux revendeurs (b2b.woodytoys.be)
 - le site de l'ERP réservé pour les employés de l'entreprise
 
+## Identification des besoins 
+
+- serveur de base de donnée (MySQL)
+- serveur web compatible avec PHP
+- serveur http
+- 2 sites (b2b et www)
+- mise en place d'un site vitrine
+- mise en place d'un site dynamique avec une connexion à la base de donnée pour les revendeurs
+
+## Identification des solutions possibles
+
+Pour les solutions des serveurs http, les 2 plus connus sont apache et nginx :
+
+| apache                                              | nginx                                                                              |
+|-----------------------------------------------------|------------------------------------------------------------------------------------|
+| fonctionne sur tout les OS                          | Fonctionne moins bien sur Windows que sur Unix                                     |
+| capable de faire tourner des contenus statiques     | plus efficace que apache pour les contenues statiques et consomme moins de mémoire |
+| capable de faire tourner des contenus dynamiques    | capable de faire tourner des contenus                                              |
+| beaucoup de documentation et est très populaire     | beaucoup de documentation et est très populaire                                    |
+| approche multithread, un thread pour chaque requête | architecture plus légère, tout tourne sur un seul thread                           |

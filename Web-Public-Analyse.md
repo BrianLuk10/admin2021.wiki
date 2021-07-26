@@ -38,5 +38,5 @@ Nous avons décidé de choisir Apache car il nous semble être une meilleur solu
 ***
 ## sources 
 
-[https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/](https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/)
-[https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.)
+- [https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/](https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/)
+- [https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.)

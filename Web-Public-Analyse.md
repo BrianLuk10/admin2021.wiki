@@ -24,5 +24,5 @@ Pour les solutions des serveurs http, les 2 plus connus sont apache et nginx :
 | fonctionne sur tout les OS                          | Fonctionne moins bien sur Windows que sur Unix                                     |
 | capable de faire tourner des contenus statiques     | plus efficace que apache pour les contenues statiques et consomme moins de mémoire |
 | capable de faire tourner des contenus dynamiques    | capable de faire tourner des contenus                                              |
-| beaucoup de documentation et est très populaire     | beaucoup de documentation et est très populaire                                    |
+| beaucoup de documentation et est très populaire     | beaucoup de documentation (uniquement en anglais) et est très populaire            |
 | approche multithread, un thread pour chaque requête | architecture plus légère, tout tourne sur un seul thread                           |

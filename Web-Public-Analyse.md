@@ -30,3 +30,5 @@ Pour les solutions des serveurs http, les 2 plus connus sont apache et nginx :
 ### choix de la solution
 
 Nous avons décidé de choisir Apache car il nous semble être une meilleur solution pour des petits sites contrairement à nginx qui est plus destiné aux grand projet web, de plus, apache est capable de faire tourner des sites statiques et surtout dynamiques à lui seul. Enfin, Apache est connu pour sa polyvalence et sa facilité d'utilisation ainsi que de posséder une grande documentation. 
+
+## Élément de configuration

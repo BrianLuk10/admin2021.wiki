@@ -32,3 +32,11 @@ Pour les solutions des serveurs http, les 2 plus connus sont apache et nginx :
 Nous avons décidé de choisir Apache car il nous semble être une meilleur solution pour des petits sites contrairement à nginx qui est plus destiné aux grand projet web, de plus, apache est capable de faire tourner des sites statiques et surtout dynamiques à lui seul. Enfin, Apache est connu pour sa polyvalence et sa facilité d'utilisation ainsi que de posséder une grande documentation. 
 
 ## Élément de configuration
+
+
+
+***
+## sources 
+
+[https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/](https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/)
+[https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.)

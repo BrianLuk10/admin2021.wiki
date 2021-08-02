@@ -65,5 +65,6 @@ Les ports ouverts sur les différents VPS sont
    > - 22 SSH
    > - 3306 Base de données (/!\sera changé)
 
-
+# Déploiement en production
+Afin de faciliter le déploiement en usine, un maxime de service seront dockerisé pour les déployer en une ligne de commande.
 

@@ -4,8 +4,8 @@
 # Plan d'adressage
 | **Qui**                | **Identifiant VoIP** | **Spécification**                                                                      |
 | ---------------------- | -------------------- | -------------------------------------------------------------------------------------- |
-| **Direction**          | 601                  | - Ne reçoit que de la secrétaire - Appel intérieur et extérieur                            |
-| **Secrétariat**        | 605                  | - Transmet vers le directeur - Peut recevoir de l’extérieur - Appel intérieur et extérieur |
+| **Direction**          | 601                  | Ne reçoit que de la secrétaire<br> Appel intérieur et extérieur                            |
+| **Secrétariat**        | 605                  | Transmet vers le directeur<br> Peut recevoir de l’extérieur<br> Appel intérieur et extérieur |
 | **Commerciaux**        | 610                  | Appel intérieur et extérieur                                                           |
 | **Commercial 1**       | 611                  | Appel intérieur et extérieur                                                           |
 | **Commercial 2**       | 612                  | Appel intérieur et extérieur                                                           |

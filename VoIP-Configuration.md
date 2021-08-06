@@ -3,8 +3,8 @@
 La configuration du service de VoIP est répartie en plusieurs fichiers.
 - extensions.conf : Il décrit ce qu'il se passe lorsqu'on appelle un numéro, basé sur les spécification du plan d'adressage
 - features.conf : Il contient des fonctionnalités suppllémentaires, dans notre cas le transfer d'appel
-- logger.conf : 
-- queues.conf : 
+- logger.conf : Il définit le format pour les logs
+- queues.conf : Il contient les options lorsqu'un utilisateur est en attente
 - rtp.conf : Il contrôle quels ports Asterisk utilise
 - sip.conf : Il contient les options générales de la configuration
 - users.conf : Il contient la configuration des utilisateurs basé sur le plan d'adressage si joint

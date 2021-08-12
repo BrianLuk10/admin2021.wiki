@@ -14,3 +14,7 @@ Fichier de configuration, permet de définir les access-lists, d'activé ou non 
 
 ## Configuration du fichier de zone db.tm1-5.ephec-ti.be
 Contient des directives et des ressources records.
+
+# Problème
+
+Le Dns fonctionne mais pas sur son container avec Docker, l'image a été build sans erreur, le container tourne sans problème, les configurations sont correcte, mais le dns ne fonctionne pas. Il n'y a aucun message d'erreur.

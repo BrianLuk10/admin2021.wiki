@@ -17,4 +17,4 @@ Contient des directives et des ressources records.
 
 # Problème
 
-Le Dns fonctionne mais pas sur son container avec Docker, l'image a été build sans erreur, le container tourne sans problème, les configurations sont correcte, mais le dns ne fonctionne pas. Il n'y a aucun message d'erreur.
+Le Dns fonctionne mais pas sur son container avec Docker, l'image a été build sans erreur, le container tourne sans problème, les configurations semblent correctes, mais le dns ne fonctionne pas. Il n'y a aucun message d'erreur.

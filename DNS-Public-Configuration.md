@@ -1,7 +1,7 @@
 # Etat de configuration
 
 ## Configuration du Dockerfile 
-fichier de configuration du dockerfile pour créer une image de notre dns
+fichier de configuration du dockerfile pour choisir une image ubuntu et crée un container de notre dns
 
 ## Configuration du named.conf
 fichier de configuration principal de bind9, permet d'ajouter les autres fichiers de configuration comme named.conf.local, named.conf.default-zone, named.conf.options

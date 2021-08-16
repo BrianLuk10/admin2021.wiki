@@ -3,6 +3,7 @@
 Séparation des différents types de configuration dans l'arborescence des fichiers, chaque commits ont des commentaires pour expliquer les changements
 ![arborescence](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/arborescence%20des%20fichier.png)
 Les commits sont séparés entre les différents membre du groupe, gros problème avec Brian qui a commit ses changements en étant en mode super utilisateur (sudo su), ses commits sont séparé en Brian et root.
+
 ![commit](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/probleme%20de%20commit.png)
 
 ## Avancement

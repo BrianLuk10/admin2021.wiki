@@ -19,7 +19,7 @@ La configuration du service de VoIP est répartie en plusieurs fichiers.
 | **Service commercial** | 610                  | Appel intérieur et extérieur                                                           |
 | **Commercial 1**       | 611                  | Appel intérieur et extérieur                                                           |
 | **Commercial 2**       | 612                  | Appel intérieur et extérieur                                                           |
-| **Service comptable ** | 620                  | Reçoit les appels extérieurs et transmet sur le premier poste libre                    |
+| **Service comptable**  | 620                  | Reçoit les appels extérieurs et transmet sur le premier poste libre                    |
 | **Comptable 1**        | 621                  | Appel intérieur et extérieur                                                           |
 | **Comptable 2**        | 622                  | Appel intérieur et extérieur                                                           |
 | **Hangar**             | 630                  | Appel intérieur                                                                        |

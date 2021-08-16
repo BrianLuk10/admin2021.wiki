@@ -12,3 +12,11 @@ L'entreprise Woodytoys a besoin d'une configuration DNS pour son entreprise, le 
 
 Bind9 car il s'agit du service le plus utilisé, elle est plutôt simple à configurer, il existe beaucoup de solution si on a des problèmes, l'installation est rapide et simple car le service peut être distribuer dans les plateformes linux et UNIX.
 
+## configuration
+
+Installer bind9
+Créer un container Docker
+Changer les fichiers pour que cela corresponde (named.conf)
+Créer le fichier de la zone et la configurer
+vérifier si tout est correcte avec la commande ```named-checkzone```
+vérifier si le SOA fonctionne avec la commande ```dig``` ou ```nslookup```

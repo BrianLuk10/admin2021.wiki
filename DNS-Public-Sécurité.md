@@ -4,14 +4,14 @@
 Le but est de rediriger les utilisateurs vers des sites pirates.
 
 ## Cache Poisoning:
-Technique pour leurrer les serveurs Dns pour leur faire croire qu'il reçoivent des réponses valide d'une requête, permet de rediriger vers des faux sites qui sont des copies du vrai site.
+Technique pour leurrer les serveurs DNS et pour leur faire croire qu'ils reçoivent des réponses valides d'une requête. Cette technique permet de rediriger vers des faux sites qui sont des copies de vrais sites.
 
 ## DDoS:
-Envoie beaucoup d'information au serveur pour qu'elle se surcharge et donc réduit ses performances ou met en panne le serveur
+Envoie beaucoup d'informations au serveur pour qu'il soit surchargé et donc que ses performances soient réduites ou qu'il se mette en panne.
 
 # Solution
 
-- Mettre à jour bind et les différents outils : 
+- Mettre à jour Bind9 et ses différents outils : 
 
 ```apt-get update && apt-get upgrade```
 
@@ -19,9 +19,9 @@ Envoie beaucoup d'information au serveur pour qu'elle se surcharge et donc rédu
 
 Limiter le transfert de zone : 
 
-- Ajouter dans ```named.conf.options``` pour éviter le transfert de zone : 
-
-```allow-transfer {none;};```
+- Ajouter dans ```named.conf.options``` l'option 
+```allow-transfer {none;};``` 
+pour éviter le transfert de zone.
 
 - Mettre en place DNSSEC
 
@@ -54,7 +54,7 @@ cela va créer un fichier de zone .signed
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec.png)
 
-autre preuve avec super tool : 
+Autre preuve avec super tool : 
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec%202.png)
 

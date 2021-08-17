@@ -6,4 +6,6 @@ Afin de limiter les accès du site b2b à la base de données, celui-ci dispose 
 
 # Etat d'avancement
 Le site https://b2b.tm1-5.ephec-ti.be et le site https://www.tm1-5.ephec-ti.be sont tous les deux disponibles. <br>
-Le site b2b se connecte à la base de données et communique avec celle-ci. Des identifiants tests sont par exemple : jouetsbroze JBjouetsbroze
+Le site b2b se connecte à la base de données et communique avec celle-ci. Des identifiants tests sont par exemple : 
+- id : jouetsbroze 
+- mdp : JBjouetsbroze

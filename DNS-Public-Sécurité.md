@@ -14,6 +14,7 @@ Envoie beaucoup d'information au serveur pour qu'elle se surcharge et donc rédu
 Mettre à jour bind et les différents outils : 
 
 ```apt-get update && apt-get upgrade```
+
 ```apt-get install bind9 bind9-doc dnsutils net-tools```
 
 Limiter le transfert de zone : 

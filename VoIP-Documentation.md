@@ -24,7 +24,7 @@ Nous pouvons également voir les canaux avec la commande `core show channels` : 
 ![showchannels](https://user-images.githubusercontent.com/50208294/129724634-0e52606f-dc85-47d8-ae7a-9194c34873c3.PNG)
 
 <br>
-Pour une vérification passive, nous pouvons consulter, dans les logs, l'ensemble des appels qui ont été passé. Ceux-ci se trouvent dans le fichier 
+Pour une vérification passive, nous pouvons consulter, dans les logs, l'ensemble des appels qui ont été passés. Ceux-ci se trouvent dans le fichier 
 
 `var/log/asterisk/crd-csv/Master.csv`
 

@@ -24,6 +24,7 @@ Nous pouvons également voir les cannaux avec la commande `core show channels` :
 Pour une vérification passive, nous pouvons consulter l'ensemble des appels qui ont été passé dans les logs. Ceux-ci se trouvent dans le fichier 
 
 `var/log/asterisk/crd-csv/Master.csv`
+
 Les colonnes sont dans l'ordre suivant : la source - la destination - le contexte - l'id de la source - le channel - le channel de destination - l'application utilisée - les dernières données - l'heure de début - l'heure de réponse - l'heure de fin - la durée en seconde - le temps total en secondes - l'action réalisée - les amaflags - l'id unique de l'appel.<br>
 Nous pouvons également consulté le journal complet des logs dans le fichier 
 `/var/log/asterisk/full`

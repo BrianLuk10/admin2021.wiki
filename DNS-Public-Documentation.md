@@ -37,3 +37,9 @@ Vérifier si le fichier de configuration est correcte :
 ```named-checkconf <fichier de configuration>```
 
 # Troubleshoot
+
+Vérification si l'hôte est joignable par ping : 
+avec les commandes ```ping <adresse ip>```, ```dig <adresse ip>``` ou ```nslookup <adresse ip>```
+
+- ping montre si l'adresse est atteignable
+- nslookup et dig sont similaire mais dig montre beaucoup plus d'information (à utiliser de préférence plutôt que le nslookup).

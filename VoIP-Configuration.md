@@ -1,15 +1,3 @@
-# Configuration
-## Fichiers
-La configuration du service de VoIP est répartie en plusieurs fichiers.
-- extensions.conf : Il décrit ce qui se passe lorsqu'on appelle un numéro, basé sur les spécifications du plan d'adressage
-- features.conf : Il contient des fonctionnalités suppllémentaires, dans notre cas, le transfer d'appel
-- logger.conf : Il définit le format pour les logs
-- queues.conf : Il contient les options lorsqu'un utilisateur est en attente
-- rtp.conf : Il contrôle quels ports Asterisk utilise
-- users.conf : Il contient la configuration des utilisateurs basée sur le plan d'adressage ci-joint
-- voicemail.con : Il contient la configuration des messageries vocales
-
-
 # Plan d'adressage
 | **Qui**                | **Identifiant VoIP** | **Spécification**                                                                      |
 | ---------------------- | -------------------- | -------------------------------------------------------------------------------------- |
@@ -40,8 +28,23 @@ C'est dans ce fichier que l'on retrouve l'ensemble des utilisateurs ainsi que le
 
 ## extensions.conf
 C'est dans ce fichier que l'on va définir ce qu'il se passe lorsque quelqu'un appelle quelqu'un d'autre.
-Dans la majorité des cas, la première chose est de faire sonner le téléphonne,  la seconde est de 
+![extensionsconf](https://user-images.githubusercontent.com/50208294/129708852-558c71c4-0d20-4cd0-b1d2-bf2e043e6f7f.PNG)
+La première chose est d'accepter l'appel sur le serveur "Answer", la seconde est d'appeller l'utilisateur que l'on tente de joindre "Dial" avec une option pour le time out en cas de non-réponse. Si il n'y a pas eu de réponse, la troisième chose est d'envoyer vers la boite vocale de l'utilisateur.La dernière chose est de raccrocher l'appel.<br>
+Afin de réaliser ce dial plan, nous nous sommes basés sur les instructions du cahier des charges.<br>
+La méthode utilisée n'est pas la meilleur car nous définissons pour chaque personne quelles action il peut faire, cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquat.
 
+## voicemail.conf
+C'est dans ce fichier que l'on va définir les prorpiétés des messageries des utilisateurs.
+![voicemailconf](https://user-images.githubusercontent.com/50208294/129719175-b48fd241-96da-455c-b5da-7ec8cb2b90d5.PNG)
+
+## rtp.conf
+C'est dans ce fihcier que l'on va définir les ports RTP pouvant être utilisés.
+![rtpconf](https://user-images.githubusercontent.com/50208294/129719337-131a406d-24cf-4a5f-9f80-053334ad2a3d.PNG)
+
+## features.conf
+C'est dans ce fichier que l'on va définir quelles sont les différentes fonctionnalités.
+![featuresconf](https://user-images.githubusercontent.com/50208294/129719567-03234211-7a5f-4591-ba4e-23cfa655f90f.PNG)
+Dans notre cas, nous avons autorisé le transfert d'appel.
 
 
 

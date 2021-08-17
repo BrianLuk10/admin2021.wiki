@@ -49,7 +49,7 @@ cela va créer un fichier de zone .signed
 
 5. remplacer dans named.conf.local le fichier de zone par le fichier de zone signé
 
-6. vérifier avec la commande `dig @localhost tm1-5.ephec-ti.be -dnssec -multiline`
+6. vérifier avec la commande `dig @localhost tm1-5.ephec-ti.be +dnssec +multiline`
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec.png)
 

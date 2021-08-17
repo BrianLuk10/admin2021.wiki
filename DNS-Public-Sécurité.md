@@ -39,6 +39,7 @@ Limiter le transfert de zone :
 3. ajouter les fichiers .key dans le fichier de zone
 
 `$INCLUDE K"nom de domaine"."chiffre".key //zsk`
+
 `$INCLUDE K"nom de domaine"."chiffre".key //ksk`
 
 4. signer la zone avec la commande 

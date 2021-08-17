@@ -44,6 +44,7 @@ $ dnssec-lookaside auto;
 4. signer la zone avec la commande 
 
 `dnssec-signzone -t -g -A -3 $(head -c 1000 /dev/urandom | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine"."chiffre".key -o "nom de domaine" -t "fichier de zone" K"nom de domaine"."chiffre".key`
+
 cela va créer un fichier de zone .signed
 
 5. remplacer dans named.conf.local le fichier de zone par le fichier de zone signé

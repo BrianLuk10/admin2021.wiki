@@ -54,4 +54,8 @@ cela va créer un fichier de zone .signed
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec.png)
 
+autre preuve avec super tool : 
+
+![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec%202.png)
+
 - Ajouter des restrictions et des autorisations dans les fichiers de configuration 

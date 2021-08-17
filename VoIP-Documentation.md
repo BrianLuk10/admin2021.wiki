@@ -21,8 +21,8 @@ Nous pouvons également voir les cannaux avec la commande `core show channels` :
 ![showchannels](https://user-images.githubusercontent.com/50208294/129724634-0e52606f-dc85-47d8-ae7a-9194c34873c3.PNG)
 
 <br>
-Pour une vérification passive, nous pouvons consulter l'ensemble des appels qui ont été passé dans les logs. Ceux-ci se trouvent `/var/log/asterisk/crd-csv/Master.csv` . Les colonnes sont dans l'ordre suivant : la source - la destination - le contexte - l'id de la source - le channel - le channel de destination - l'application utilisée - les dernières données - l'heure de début - l'heure de réponse - l'heure de fin - la durée en seconde - le temps total en secondes - l'action réalisée - les amaflags - l'id unique de l'appel.<br>
-Nous pouvons également consulté le journal complet des logs dans `/var/log/asterisk/full` .
+Pour une vérification passive, nous pouvons consulter l'ensemble des appels qui ont été passé dans les logs. Ceux-ci se trouvent ` /var/log/asterisk/crd-csv/Master.csv` . Les colonnes sont dans l'ordre suivant : la source - la destination - le contexte - l'id de la source - le channel - le channel de destination - l'application utilisée - les dernières données - l'heure de début - l'heure de réponse - l'heure de fin - la durée en seconde - le temps total en secondes - l'action réalisée - les amaflags - l'id unique de l'appel.<br>
+Nous pouvons également consulté le journal complet des logs dans ` /var/log/asterisk/full` .
 
 
 

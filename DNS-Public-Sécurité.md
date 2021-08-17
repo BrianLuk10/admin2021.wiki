@@ -11,7 +11,7 @@ Envoie beaucoup d'information au serveur pour qu'elle se surcharge et donc rédu
 
 # Solution
 
-Mettre à jour bind et les différents outils : 
+- Mettre à jour bind et les différents outils : 
 
 ```apt-get update && apt-get upgrade```
 
@@ -19,6 +19,8 @@ Mettre à jour bind et les différents outils :
 
 Limiter le transfert de zone : 
 
-Ajouter dans ```named.conf.options``` pour éviter le transfert de zone : 
+- Ajouter dans ```named.conf.options``` pour éviter le transfert de zone : 
 
 ```allow-transfer {none;};```
+
+- Mettre en place DNSSEC

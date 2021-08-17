@@ -15,7 +15,7 @@ Le principe est d'envoyer des e-mails ressemblant à ceux d'une société reconn
 Le principe est de demander au navigateur d'éxcécuter un script malveillant afin de modifier les formulaires ou d'éxcécuter un malware en arrière-plan.
 
 ## 6.Mauvaise configuration de la base de données
-Le principe est d'utiliser une base de données mal sécurisée soit par l'utilisation d'un compte root ou le port non changé
+Le principe est d'utiliser une base de données mal sécurisée soit par l'utilisation d'un compte root ou le port 3306 non changé
 
  
 
@@ -28,12 +28,12 @@ De plus, afin d'éviter des échanges en HTTP, les sites redirigent le traffic e
 ## Utilisation de PDO_mysql
 Ce pilote va créer une couche d'abstraction entre le formulaire et la base de données, ce qui va permettre d'éviter les injections SQL.
 
-## Mise en place de fail2ban
+## Mise en place de Fail2ban
 Cela fait également partie de la sécurisation du prototype.<br>
-Fail2ban va permettre, quand il est activé pour apache, de blacklisté une adresse ip pendant un temps donné. Dans notre cas, la configuration pour les attaques sur Apache est configurée pour que en cas de trop nombreuse requetes sur une courte période, l'adresse ip soit bannie.
+Fail2ban va permettre, quand il est activé pour Apache, de blacklister une adresse ip pendant un temps donné. Dans notre cas, la configuration pour les attaques sur Apache est configurée pour qu'en cas de trop nombreuses requêtes sur une courte période, l'adresse ip soit bannie.
 
 ## Base de données
 La base de données est protégée de trois manières différentes.<br>
-Dans un premier temps, le site b2b se connecte avec un utilisateur propre qui n'a comme permissions que la lecture sur la table client.<br>
+Dans un premier temps, le site b2b se connecte avec un utilisateur propre qui n'a comme permission que la seule lecture sur la table 'clients'.<br>
 Dans un second temps, la base de données n'est pas accessible depuis le port 3306 mais le 3316, afin d'éviter des attaques par brute force.<br>
 Dans un troisième temps, l'utilisateur root ne peut se connecter que depuis un terminal sur la machine hôte et non depuis l'extérieur.

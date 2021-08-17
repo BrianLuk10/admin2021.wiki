@@ -7,6 +7,17 @@ L'entreprise Woodytoys a besoin d'une configuration DNS pour son entreprise, le 
 1. Bind9 : serveur DNS le plus utilisé, logiciel libre et est disponible sur les plateformes linux
 2. PowerDNS : programme en C++ qui offre plusieurs possibilités
 3. Dnsmasq : outil léger qui propose plusieurs services comme la mise en cache DNS le DHCP ou le transfert DNS
+4. Unbound : un résolveur DNS validateur, cache, récursif.
+
+## différence entre les solutions
+
+Bind : peut servir en tant que name server autoritaire ou récursif. Possède des features comme l'ipv6, dnssec ou tig transfère. Pensé pour les appareils Unix.
+
+Dnsmasq : logiciel gratuit avec le serveur Dns le plus léger et facilement configurable, peut fonctionner en tant que serveur DHCP, recommandé pour des petits réseaux.
+
+PowerDNS : écrit en C++, similaire et rivalise avec Bind mais ne possède pas d'interface comme ce dernier, tout se fait par ligne de commande.
+
+Unbound : écrit en java puis réécrit en C, utilise les dernières technologie mais contrairement à Bind, il sert uniquement en récursif.
 
 ## choix de la solution
 

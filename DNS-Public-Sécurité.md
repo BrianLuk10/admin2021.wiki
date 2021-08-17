@@ -25,4 +25,29 @@ Limiter le transfert de zone :
 
 - Mettre en place DNSSEC
 
+1. activer dnssec dans `named.conf.option` : 
+```
+$ dnssec-enable yes;
+$ dnssec-validation yes;
+$ dnssec-lookaside auto;
+```
+2. créer zone de clé ZSK et KSK
+
+`dnssec-keygen -a NSEC3RSASHA1 -b 2048 -n ZONE example.com`
+`dnssec-keygen -f KSK -a NSEC3RSASHA1 -b 4096 -n ZONE example.com`
+
+3. ajouter les fichiers .key dans le fichier de zone
+
+`$INCLUDE K"nom de domaine"."chiffre".key //zsk`
+`$INCLUDE K"nom de domaine"."chiffre".key //ksk`
+
+4. signer la zone avec la commande 
+
+`dnssec-signzone -t -g -A -3 $(head -c 1000 /dev/urandom | sha1sum | cut -b 1-16) -N INCREMENT -k K"nom de domaine"."chiffre".key -o "nom de domaine" -t "fichier de zone" K"nom de domaine"."chiffre".key`
+cela va créer un fichier de zone .signed
+
+5. remplacer dans named.conf.local le fichier de zone par le fichier de zone signé
+
+![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec.png)
+
 - Ajouter des restrictions et des autorisations dans les fichiers de configuration 

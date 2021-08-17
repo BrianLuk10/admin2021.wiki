@@ -15,5 +15,20 @@ Projet/
 ```
 # Maintenance
 
+Mettre à jour les paquets d'installation : 
+```apt-get update``` & ```apt-get upgrade```
+
+Installer bind :
+```apt-get install bind9```
+
+Relancer le service bind9 après chaque modification :
+```service bind9 restart```
+
+Connaitre le status du service bind9 en cours :
+```service bind9 status```
+
+Commande pour lancer et arreter le service bind9 : 
+```service bind9 start``` & ```service bind9 stop```
+
 
 # Troubleshoot

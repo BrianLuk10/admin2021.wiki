@@ -27,9 +27,9 @@ Pour les solutions des serveurs http, les 2 plus connus sont Apache et NGINX :
 | beaucoup de documentation et est très populaire     | beaucoup de documentation (uniquement en anglais) et est très populaire            |
 | approche multithread, un thread pour chaque requête | architecture plus légère, tout tourne sur un seul thread                           |
 
-### choix de la solution
+### Choix de la solution
 
-Nous avons décidé de choisir Apache car il nous semble être une meilleure solution pour des petits sites contrairement à NGINX qui est plus destiné aux grands projets web, de plus, Apache est capable de faire tourner des sites statiques et surtout dynamiques à lui seul. Enfin, Apache est connu pour sa polyvalence et sa facilité d'utilisation ainsi que de posséder une grande documentation. 
+Nous avons décidé de choisir Apache car il nous semble être une meilleure solution pour des petits sites contrairement à NGINX qui est plus destiné aux grands projets web, de plus; Apache est capable de faire tourner des sites statiques et surtout dynamiques à lui seul. Enfin, Apache est connu pour sa polyvalence et sa facilité d'utilisation ainsi que pour posséder une grande documentation. 
 
 ## Éléments de configuration
 

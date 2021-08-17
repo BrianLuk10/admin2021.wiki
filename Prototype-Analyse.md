@@ -4,9 +4,9 @@
 
 ## Explications
 Pour le schéma réseau, nous avons divisé notre réseau en 3 parties : DMZ, Zone interne et Réseau interne. 
-La zone DMZ est la zone qui doit être disponible depuis l'extérieur, on y retrouve donc le site b2b ainsi que le site vitrine. De plus nous avons également ajouté le service mail ainsi que VoIP dans cette zone.
+La zone DMZ est la zone qui doit être disponible depuis l'extérieur, on y retrouve donc le site b2b ainsi que le site vitrine. De plus, nous avons également ajouté le service mail ainsi que VoIP dans cette zone.
 <br>
-La zone interne va contenir les différents services dont les employés ont besoins, on y retrouve donc le site erp, la base de données, le SOA interne.
+La zone interne va contenir les différents services dont les employés ont besoin, on y retrouve donc le site ERP, la base de données, le SOA interne.
 Cette zone doit être la plus sécurisée.
 Afin de protéger la base de données et d'en limiter les accès venant de l'extérieur, un utilisateur spécifique est utilisé par le site b2b. Cet utilisateur n'aura que des autorisations de lecture sur la table client ainsi que la table produit.
 <br>
@@ -14,7 +14,7 @@ Le réseau interne est consitué des différents postes et appareils répartis a
 <br>
 Le plan d'adressage est le suivant
 
-* La zone DMZ est composé d'adresse en 172.16.1.X
+* La zone DMZ est composé d'adresses en 172.16.1.X
 Chaque service dispose de sa propre adresse
    > - Le site b2b : 172.16.1.1
    > - Le site vitrine : 172.16.1.2
@@ -22,13 +22,13 @@ Chaque service dispose de sa propre adresse
    > - Le SOA externe : 172.16.1.4
    > - Le service VoIP : 172.16.1.5
 
-* La zone interne est composé d'adresse en 192.168.0.X
+* La zone interne est composée d'adresses en 192.168.0.X
 Chaque service dispose de sa propre adresse au sein du VLAN 0
    > - La base de données : 192.168.0.1
    > - Le SOA interne : 192.168.0.2
-   > - Le site erp : 192.168.0.3
-* Le réseau interne est composé d'adresse en 192.168.X.Y
-Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une autre entreprise. Chaque service dispose de son propre VLAN. Le total d'adresse autorisé par VLAN est de 254, ce qui est largement suffisant pour subvenir à une fusion.
+   > - Le site ERP : 192.168.0.3
+* Le réseau interne est composé d'adresses en 192.168.X.Y
+Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une autre entreprise. Chaque service dispose de son propre VLAN. Le nombre total d'adresses autorisé par VLAN est de 254, ce qui est largement suffisant pour subvenir à une fusion.
    > - Le VLAN 01 est attribué à la direction
    > - Le VLAN 02 est attribué au secrétariat
    > - Le VLAN 03 est attribué au service commercial
@@ -48,7 +48,7 @@ Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une 
 
 ## Explications
 Afin de pouvoir bien dissocier les éléments accessibles depuis l'extérieur et l'intérieur, nous avons décidé de mettre toute la DMZ dans un seul et même VPS (celui de Gaëtan) qui sera sécurisé le plus possible.
-Un deuxième VPS (celui de Brian) sera utilisé pour les services internes mais également le réseau interne. Ce VPS sera celui qui autorisera le moins les accès depuis l'extérieur.
+Un deuxième VPS (celui de Brian) sera utilisé pour les services internes mais également le réseau interne. Ce VPS sera celui qui autorisera le moins d'accès depuis l'extérieur.
 Le troisième VPS (celui de Gaël) est utilisé à des fins de tests si besoin.
 <br>
 Les ports ouverts sur les différents VPS sont
@@ -66,5 +66,5 @@ Les ports ouverts sur les différents VPS sont
    > - 3306 Base de données (/!\sera changé)
 
 # Déploiement en production
-Afin de faciliter le déploiement en usine, un maxime de service seront dockerisé pour les déployer en une ligne de commande.
+Afin de faciliter le déploiement en usine, un maxime de services seront dockerisé pour les déployer en une ligne de commande.
 

@@ -15,10 +15,10 @@
 
 # Création du service
 ## Dockerfile
-Afin de créer notre service VoIP, nous sommes partis d'une image Ubuntu 18.04 sur laquelle nous avons installé Asterisk ainsi que les différents éléments nécessaire à son bon fonctionnement.
-## Les fichiers de configurations
+Afin de créer notre service VoIP, nous sommes partis d'une image Ubuntu 18.04 sur laquelle nous avons installé Asterisk ainsi que les différents éléments nécessaires à son bon fonctionnement.
+## Les fichiers de configuration
 ## sip.conf
-C'est dans ce fichier que l'on retrouve les paramêtres généraux mais également les différents téléphonnes disponibles.<br>
+C'est dans ce fichier que l'on retrouve les paramêtres généraux mais également les différents téléphones disponibles.<br>
 On retrouve également le modèle pour ajouter un utilisateur.
 
 ![sipconf](https://user-images.githubusercontent.com/50208294/129593118-eb9155a0-ef1a-410c-862a-cc40488e0dfc.PNG)
@@ -33,9 +33,9 @@ C'est dans ce fichier que l'on va définir ce qu'il se passe lorsque quelqu'un a
 
 ![extensionsconf](https://user-images.githubusercontent.com/50208294/129708852-558c71c4-0d20-4cd0-b1d2-bf2e043e6f7f.PNG)
 
-La première chose est d'accepter l'appel sur le serveur "Answer", la seconde est d'appeller l'utilisateur que l'on tente de joindre "Dial" avec une option pour le time out en cas de non-réponse. Si il n'y a pas eu de réponse, la troisième chose est d'envoyer vers la boite vocale de l'utilisateur.La dernière chose est de raccrocher l'appel.<br>
+La première chose est d'accepter l'appel sur le serveur "Answer", la seconde est d'appeller l'utilisateur que l'on tente de joindre "Dial" avec une option pour le time out en cas de non-réponse. S'il n'y a pas eu de réponse, la troisième chose est d'envoyer vers la boîte vocale de l'utilisateur. La dernière chose est de raccrocher l'appel.<br>
 Afin de réaliser ce dial plan, nous nous sommes basés sur les instructions du cahier des charges.<br>
-La méthode utilisée n'est pas la meilleur car nous définissons pour chaque personne quelles action il peut faire, cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquat.
+La méthode utilisée n'est pas la meilleure car nous définissons pour chaque personne quelles actions il peut faire; cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquat.
 
 ## voicemail.conf
 C'est dans ce fichier que l'on va définir les prorpiétés des messageries des utilisateurs.

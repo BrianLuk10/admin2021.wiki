@@ -18,22 +18,22 @@ Projet/
 Mettre à jour les paquets d'installation : 
 ```apt-get update``` & ```apt-get upgrade```
 
-Installer bind :
+Installer Bind9 :
 ```apt-get install bind9```
 
-Relancer le service bind9 après chaque modification :
+Relancer le service Bind9 après chaque modification :
 ```service bind9 restart```
 
-Connaitre le status du service bind9 en cours :
+Connaître le status du service Bind9 en cours :
 ```service bind9 status```
 
-Commande pour lancer et arreter le service bind9 : 
+Commande pour lancer et arrêter le service Bind9 : 
 ```service bind9 start``` & ```service bind9 stop```
 
-Vérifier si les fichiers de zone sont correcte : 
+Vérifier si les fichiers de zone sont correctes : 
 ```named-checkzone <nom de la zone> <nom du fichier>```
 
-Vérifier si le fichier de configuration est correcte : 
+Vérifier si le fichier de configuration est correct : 
 ```named-checkconf <fichier de configuration>```
 
 # Troubleshoot
@@ -42,4 +42,4 @@ Vérification si l'hôte est joignable par ping :
 avec les commandes ```ping <adresse ip>```, ```dig <adresse ip>``` ou ```nslookup <adresse ip>```
 
 - ping montre si l'adresse est atteignable
-- nslookup et dig sont similaire mais dig montre beaucoup plus d'information (à utiliser de préférence plutôt que le nslookup).
+- nslookup et dig sont similaires mais dig montre beaucoup plus d'informations (à utiliser de préférence plutôt que le nslookup).

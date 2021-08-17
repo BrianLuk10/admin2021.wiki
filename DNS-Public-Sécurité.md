@@ -24,3 +24,5 @@ Limiter le transfert de zone :
 ```allow-transfer {none;};```
 
 - Mettre en place DNSSEC
+
+- Ajouter des restrictions et des autorisations dans les fichiers de configuration 

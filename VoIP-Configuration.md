@@ -20,15 +20,19 @@ Afin de créer notre service VoIP, nous sommes partis d'une image Ubuntu 18.04 s
 ## sip.conf
 C'est dans ce fichier que l'on retrouve les paramêtres généraux mais également les différents téléphonnes disponibles.<br>
 On retrouve également le modèle pour ajouter un utilisateur.
+
 ![sipconf](https://user-images.githubusercontent.com/50208294/129593118-eb9155a0-ef1a-410c-862a-cc40488e0dfc.PNG)
 
 ## users.conf
 C'est dans ce fichier que l'on retrouve l'ensemble des utilisateurs ainsi que leur configuration.
+
 ![usersconf](https://user-images.githubusercontent.com/50208294/129597937-be481b36-11fe-4941-aaff-2e80781a7c93.PNG)
 
 ## extensions.conf
 C'est dans ce fichier que l'on va définir ce qu'il se passe lorsque quelqu'un appelle quelqu'un d'autre.
+
 ![extensionsconf](https://user-images.githubusercontent.com/50208294/129708852-558c71c4-0d20-4cd0-b1d2-bf2e043e6f7f.PNG)
+
 La première chose est d'accepter l'appel sur le serveur "Answer", la seconde est d'appeller l'utilisateur que l'on tente de joindre "Dial" avec une option pour le time out en cas de non-réponse. Si il n'y a pas eu de réponse, la troisième chose est d'envoyer vers la boite vocale de l'utilisateur.La dernière chose est de raccrocher l'appel.<br>
 Afin de réaliser ce dial plan, nous nous sommes basés sur les instructions du cahier des charges.<br>
 La méthode utilisée n'est pas la meilleur car nous définissons pour chaque personne quelles action il peut faire, cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquat.
@@ -39,11 +43,14 @@ C'est dans ce fichier que l'on va définir les prorpiétés des messageries des 
 
 ## rtp.conf
 C'est dans ce fihcier que l'on va définir les ports RTP pouvant être utilisés.
+
 ![rtpconf](https://user-images.githubusercontent.com/50208294/129719337-131a406d-24cf-4a5f-9f80-053334ad2a3d.PNG)
 
 ## features.conf
 C'est dans ce fichier que l'on va définir quelles sont les différentes fonctionnalités.
+
 ![featuresconf](https://user-images.githubusercontent.com/50208294/129719567-03234211-7a5f-4591-ba4e-23cfa655f90f.PNG)
+
 Dans notre cas, nous avons autorisé le transfert d'appel.
 
 

@@ -4,8 +4,16 @@ Installation de Postfix avec la commande :
 
 `apt-get install postfix`
 
+choisir la configuration Internet Site
+
 Installation de Dovecot en IMAP et POP3 : 
 
 `apt-get install dovecot-imapd` & `apt-get install dovecot-pop3d`
 
-Changer le hostname pour qu'il corresponde 
+Changez le hostname pour qu'il corresponde au nom de domaine.
+
+Configurez le main.cf de Postfix et ajouter `home_mailbox = Maildir/` pour que les mails soient envoyé dans le dossier Maildir de l'utilisateur
+
+Créez des utilisateurs avec adduser.
+
+Envoyez des mails avec la commande `# echo "<Le contenu du mail>" | mail -s "<sujet>" user@monDomaine.com`

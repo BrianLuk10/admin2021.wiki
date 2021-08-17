@@ -35,5 +35,5 @@ Fail2ban va permettre, quand il est activé pour apache, de blacklisté une adre
 ## Base de données
 La base de données est protégée de trois manières différentes.<br>
 Dans un premier temps, le site b2b se connecte avec un utilisateur propre qui n'a comme permissions que la lecture sur la table client.<br>
-Dans un second temps, la base de données n'est pas accessible depuis le port 3306 mais le 3316, afin d'éviter des attaques par brute force.
+Dans un second temps, la base de données n'est pas accessible depuis le port 3306 mais le 3316, afin d'éviter des attaques par brute force.<br>
 Dans un troisième temps, l'utilisateur root ne peut se connecter que depuis un terminal sur la machine hôte et non depuis l'extérieur.

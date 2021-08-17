@@ -1,6 +1,6 @@
 ## Besoin 
 
-L'entreprise souhaite un service VoIP depuis le réseau internet avec l'adresse de contact Woodytoys (contact@woodytoy.be) afin que les clients puissent appeler. Chaque appel extérieur est redirigé vers le secrétariat. Les employés doivent être capables de passer des appels depuis l'intérieur et l'extérieur de la société et chaque employé possède une boîte vocale à eux.
+L'entreprise souhaite un service VoIP depuis le réseau internet avec l'adresse de contact Woodytoys (contact@woodytoy.be) afin que les clients puissent appeler. Chaque appel extérieur est redirigé vers le secrétariat. Les employés doivent être capables de passer des appels vers l'intérieur et l'extérieur de la société et chaque employé possède une boîte vocale personnelle.
 
 ## Identification des solutions possibles
 

@@ -1,14 +1,14 @@
 ## Besoin 
 
-L'entreprise souhaite un service VoIP depuis le réseaux internet avec l'adresse de contact Woodytoys (contact@woodytoy.be) afin que les clients puissent appeler. Chaque appel extérieur est redirigé vers le secrétariat. Les employés doivent être capable de passer des appels depuis l'intérieur et l'extérieur de la société et chaque employé possède une boite vocal à eux.
+L'entreprise souhaite un service VoIP depuis le réseau internet avec l'adresse de contact Woodytoys (contact@woodytoy.be) afin que les clients puissent appeler. Chaque appel extérieur est redirigé vers le secrétariat. Les employés doivent être capables de passer des appels depuis l'intérieur et l'extérieur de la société et chaque employé possède une boîte vocale à eux.
 
-## Identification des solutions possible
+## Identification des solutions possibles
 
 - Asterisk
 - 3CX
 - Elastix
 
-| asterisk      | 3cx           | elastix                      |
+| Asterisk      | 3CX           | Elastix                      |
 |---------------|---------------|------------------------------|
 | gratuit       | payant        | payant                       |
 | windows,linux | windows,linux | windows, linux, IOS, Android |
@@ -18,7 +18,7 @@ L'entreprise souhaite un service VoIP depuis le réseaux internet avec l'adresse
 
 ## Choix et justification
 
-Nous avons décidé de partir sur Asterisk car il s'agit du logiciel de téléphonie le plus utilisé et qui en plus est open source. Il est, de plus, gratuit contrairement aux autres choix et est régulièrement mis à jour. Asterisk possède également une large documentation et est compatible avec de nombreux système d'exploitation. Finalement, on peut utiliser Asterisk sans avoir besoin de suivre des formations 
+Nous avons décidé de partir sur Asterisk car il s'agit du logiciel de téléphonie le plus utilisé et qui, en plus, est open source. Il est, de plus, gratuit contrairement aux autres choix et est régulièrement mis à jour. Asterisk possède également une large documentation et est compatible avec de nombreux système d'exploitation. Finalement, on peut utiliser Asterisk sans avoir besoin de suivre des formations.
 
 
 ***

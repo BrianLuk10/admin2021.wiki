@@ -1,5 +1,11 @@
 # Configuration
 
+## L'ERP
+Il est basé sur une image php:7.0-apache car il doit pouvoir exécuter du code permettant de se connecter à la base de données.
+Afin de l'utiliser convenablement, les fichiers doivent se trouver dans /var/www/html . Nous y avons donc copié notre index.php ainsi que config.php qui permet à notre index de se connecter à la base de données.
+L'image php:7.0-apache est basé sur apache avec l'extension php déjà activée.
+
+
 ## La base de données
 Il n'est pas spécifié dans les consignes d'utiliser une base de données relationnelles car les informations que nous devons utiliser actuellement ne disposent d'aucunes relations entre elles. Cependant, nous avons décidé de quand même utiliser une base de données relationnelles car nous pouvons imaginer que les clients vont être liés à des commandes, elles-même liées aux produits. Afin de ne pas devoir réimplementer une nouvelle base de données par la suite, nous avons donc directement choisit la solution.
 Nous avons également déjà mis en place les différentes clés primaires et index pour faciliter l'évolution de la base de données.

@@ -27,9 +27,9 @@ Limiter le transfert de zone :
 
 1. activer dnssec dans `named.conf.option` : 
 ```
-$ dnssec-enable yes;
-$ dnssec-validation yes;
-$ dnssec-lookaside auto;
+ dnssec-enable yes;
+ dnssec-validation yes;
+ dnssec-lookaside auto;
 ```
 2. créer zone de clé ZSK et KSK
 

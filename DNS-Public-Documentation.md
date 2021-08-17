@@ -30,5 +30,10 @@ Connaitre le status du service bind9 en cours :
 Commande pour lancer et arreter le service bind9 : 
 ```service bind9 start``` & ```service bind9 stop```
 
+Vérifier si les fichiers de zone sont correcte : 
+```named-checkzone <nom de la zone> <nom du fichier>```
+
+Vérifier si le fichier de configuration est correcte : 
+```named-checkconf <fichier de configuration>```
 
 # Troubleshoot

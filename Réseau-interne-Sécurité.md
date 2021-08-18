@@ -4,3 +4,5 @@ Les risques pour la base de données sont une utilisation abusive des droits oct
 Pour ajouter un utilisateur dans la base de données, il faut entrer dans le container bdd et exécuter en tant que root les commandes suivantes dans l'interface mysql : 
 - `CREATE USER nomUtilisateur IDENTIFIED WITH mysql_native_password BY 'motDePasse';`
 - `GRANT actionPossibles ON woodytoys.tables TO 'nomUtilisateur'@'ipPoste';`
+
+La première commande permet d'ajouter un utilisateur à la base de données avec un mot de passe qui lui est propre. La seconde permet de lui octroyer certains droits (SELECT, UPDATE, CREATE, DELETE,...) sur la ou les tables de la base de données. Ces accès ne seront autorisé que depuis l'ip du poste ou depuis n'importe où avec le wildcard %.

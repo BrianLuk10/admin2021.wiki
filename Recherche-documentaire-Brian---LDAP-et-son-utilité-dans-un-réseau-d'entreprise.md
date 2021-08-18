@@ -44,4 +44,3 @@ Finalement, elle est compatible avec de nombreuse applications et prend en d√©j√
 - [http://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-rg-fr-4/ch-ldap.html](http://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-rg-fr-4/ch-ldap.html)
 - [https://openclassrooms.com/fr/courses/2257706-presentation-du-concept-dannuaire-ldap/2263561-references](https://openclassrooms.com/fr/courses/2257706-presentation-du-concept-dannuaire-ldap/2263561-references)
 
-2

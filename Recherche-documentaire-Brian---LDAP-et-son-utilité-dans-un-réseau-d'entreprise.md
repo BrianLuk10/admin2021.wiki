@@ -1,5 +1,3 @@
-Luk Brian17/08/2021
-
 # Recherche documentaire : le protocole LDAP et son utilité dans un réseau d&#39;entreprise.
 
 **LDAP c&#39;est quoi ?**
@@ -27,7 +25,7 @@ Normalisé par l&#39;IETF (Internet Engineering Task Force), un organisme qui é
 
 L&#39;architecture de LDAP se présente sous forme d&#39;arbre appelé DIT (Directory Information Tree) où les informations ou les entrées sont représentées sous forme de branche. Une branche sur la racine est le root. Une entrée est constituée d&#39;un ensemble d&#39;attributs et chaque attribut possède un nom, un type et une ou plusieurs valeurs. Chaque entrée possède un identifiant unique, le DN (Distinguished Name) composé de son RDN (Relative Distinguished Name) suivi du DN de son parent.
 
-![](RackMultipart20210818-4-1u6nfdf_html_51c72b339275991d.png)
+![](https://docs.geoserver.org/latest/en/user/_images/acme_ldap.png)
 
 Par exemple si on prend le schéma ci-dessus, le RDN de bob est rnd : _uid = bob_ et son DN est dn : _uid = bob, ou = People, dc = acme, dc = org_
 

@@ -76,6 +76,9 @@ La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dov
 - http://www.yolinux.com/TUTORIALS/Sendmail.html , consulté le 10 août 2021
 
 
+# Responsable
+Gaëtan : https://youtu.be/um_Lta7M8eg
+
 
 
 

@@ -9,3 +9,6 @@ Le site https://b2b.tm1-5.ephec-ti.be et le site https://www.tm1-5.ephec-ti.be s
 Le site b2b se connecte à la base de données et communique avec celle-ci. Des identifiants tests sont par exemple : 
 - id : jouetsbroze 
 - mdp : JBjouetsbroze
+
+# Responsable
+Gaëtan : https://youtu.be/ZTqO4SCQaZQ

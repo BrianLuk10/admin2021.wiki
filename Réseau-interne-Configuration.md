@@ -1,4 +1,18 @@
-# Configuration
+# Fichiers de configuration
+Les fichiers de configuration de l'intranet se trouvent dans le répertoire [Sites/Interne/](https://github.com/BrianLuk10/admin2021/tree/main/Sites/Interne).
+```
+Interne
+|-html
+|  |-index.php
+|-Dockerfile
+```
+
+Les fichiers de configuration de la base de données se trouvent dans le répertoire [BDD](https://github.com/BrianLuk10/admin2021/tree/main/BDD)
+```
+BDD
+|-Dockerfile
+|-woodytoys.sql
+```
 
 ## L'ERP
 Il est basé sur une image php:7.0-apache car il doit pouvoir exécuter du code permettant de se connecter à la base de données.
@@ -12,3 +26,4 @@ Nous avons également déjà mis en place les différentes clés primaires et in
 Notre choix en terme de base de données relationnelle s'est tourné vers du MySQL car c'est une solution que nous connaissons bien et qui est pérenne dans le temps.
 La base de données est stockée sur le VPS de Brian, le plus sécurisé, il est accessible depuis le site b2b avec des droits limités en lecture sur la table client et depuis l'erp avec des droits en écriture et lecture sur toutes les tables.
 De plus afin de sécuriser son accès, chaque site accède via un utilisateur propre.
+

@@ -39,5 +39,6 @@
 
 # Recherche documentaire
 * [Gaëtan - Evolution de SSH](https://github.com/BrianLuk10/admin2021/wiki/Recherche-documentaire-Ga%C3%ABtan---%C3%89volution-de-l'acc%C3%A8s-%C3%A0-distance)
+* [Brian - LDAP et son utilité dans un réseau d'entreprise](https://github.com/BrianLuk10/admin2021/wiki/Recherche-documentaire-Brian---LDAP-et-son-utilit%C3%A9-dans-un-r%C3%A9seau-d'entreprise)
 
 

@@ -17,6 +17,10 @@ Une autre application courante de Telnet actuellement est d'envoyer sur des port
 Les données étant échangées en clair, l'utilisation de tcpdump ou wireshar permet d'intercépter l'entierté des communications.<br>
 Actuellement, telnet n'est plus installé par défaut sur les systèmes Linux, il faut donc l'installer manuellement si l'on veut l'utiliser dans un réseau interne ou pour tester des services.
 
+
+## Principe de fonctionnement
+/!\
+
 # Rlogin
 
 

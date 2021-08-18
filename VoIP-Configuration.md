@@ -54,5 +54,8 @@ C'est dans ce fichier que l'on va définir quelles sont les différentes fonctio
 
 Dans notre cas, nous avons autorisé le transfert d'appel.
 
+# Responsable
+Gaëtan : https://youtu.be/0UXeHAzav0M
+
 
 

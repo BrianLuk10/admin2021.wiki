@@ -24,7 +24,7 @@ Configurez le main.cf de Postfix et ajouter `home_mailbox = Maildir/` pour que l
 
 Créez des utilisateurs avec adduser.
 
-Envoyez des mails avec la commande `# echo "<Le contenu du mail>" | mail -s "<sujet>" user@monDomaine.com`
+Envoyez des mails avec la commande `telnet <adresse ip> 25` `# echo "<Le contenu du mail>" | mail -s "<sujet>" user@monDomaine.com`
 
 Les mails sont stocké dans le dossier `Maildir/new/` de l'utilisateur, pour les lire, utiliser la commande `sudo cat <chiffre>.<nom de domaine>`
 

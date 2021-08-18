@@ -4,7 +4,7 @@
 
 - Crée l'image docker avec `docker build -t <nom d'image> .`
 
-- Lancer le container avec l'image ``docker run -itd --name=<nom du container> -p 53:53 -p 143:143 -p 465:465 -p 993:993 -h=<nom de domaine> <nom de l'image>`
+- Lancer le container avec l'image `docker run -itd --name=<nom du container> -p 53:53 -p 143:143 -p 465:465 -p 993:993 -h=<nom de domaine> <nom de l'image>`
 
 ## Postfix et Dovecot
 

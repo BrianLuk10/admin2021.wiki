@@ -59,3 +59,6 @@ Autre moyen pour verifier le DNSSEC avec mxtoolbox :
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec%202.png)
 
 - Ajouter des restrictions et des autorisations dans les fichiers de configuration 
+
+# Responsable 
+Brian : https://youtu.be/S5AelAnjJp8

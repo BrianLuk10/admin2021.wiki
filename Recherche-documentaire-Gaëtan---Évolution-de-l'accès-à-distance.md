@@ -1,12 +1,12 @@
 # Un peu d'histoire
-Au début de l'histoire de l'informatique, les machines physiques étaient toujours reliées par câbles aux périphériques permettant de les commander. Petit à petit, les machines sont devenues plus petites et dès 1960, les premières machines sur réseau se sont développées. Afin de ne pas obliger l'utilisateur à se déplacer vers une mahcine, un système d'accès à distance a été mis en place. Telnet fut le premier. Dans les années 70 et 80, les réseaux informatiques se sont développés, rendant les accès à distance plus populaire.<br>
+Au début de l'histoire de l'informatique, les machines physiques étaient toujours reliées par câbles aux périphériques permettant de les commander. Petit à petit, les machines sont devenues plus petites et dès 1960, les premières machines sur réseau se sont développées. Afin de ne pas obliger l'utilisateur à se déplacer vers une mahcine, un système d'accès à distance a été mis en place. Telnet fut le premier. Dans les années 70 et 80, les réseaux informatiques se sont développés, rendant les accès à distance plus populaires.<br>
 Dans un premier temps, avec l'utilisation de Telnet, une grande confiance entre la machine et le réseau qui la contenait était requise mais cela ne posait pas de problème car chaque réseau était indépendant, nous n'étions pas encore au stade actuel où toutes les machines sont interconnectées via internet.<br>
 Dans un second temps, dans les années 90, SSH vient apporter la sécurisation des échanges entre le client et le seveur.
 
 
 # Telnet
 ## Les débuts
-Telnet, acronyme de TErminal NETwork, a été créé en 1969 pour permettre de communiquer avec un serveur distant au moyen de lignes de texte. Il se base sur le protocole TCP du réseau et le port 23. Les messages transitants entre le client et le serveur se font en clair : ceci pose des problèmes de sécurité. En 1995, SSH, acronyme de Secure SHell, viendra combler les problèmes.<br>
+Telnet, acronyme de TErminaL NETwork, a été créé en 1969 pour permettre de communiquer avec un serveur distant au moyen de lignes de texte. Il se base sur le protocole TCP du réseau et le port 23. Les messages transitants entre le client et le serveur se font en clair : ceci pose des problèmes de sécurité. En 1995, SSH, acronyme de Secure SHell, viendra combler les problèmes.<br>
 L'aspect sécurité n'était, dans un premier temps, pas primodridal car Telnet servait à accéder à des serveurs au sein d'un même réseau. Les réseaux n'étant pas encore interconnectés comme actuellement, les échanges de texte en clair n'étaient pas problématiques.<br>
 
 ## Utilisation de Telnet actuellement
@@ -27,13 +27,13 @@ Dans le cas où l'on veut se connecter sur un autre port : ```telnet server XXXX
 ## L'évolution de SSH1 à SSH2 et OpenSSH
 En 1995, Tatu Ylönen a créé SSH dans sa première version afin de pallier au manque de sécurité de Telnet. Créé dans un premier temps pour son usage personnel, il a rapidement été mis à disposition en Open Source pour d'autres utilisateurs.<br>
 SSH se base également sur le protocole TCP mais utilise le port 22. <br>
-Dès décembre 1995, la société SSH Communications Security a été fondée afin de développer et commercialiser SSH, rendant alors SSH un logiciel propriétaire.<br>
+Dès décembre 1995, la société SSH Communications Security a été fondée afin de développer et commercialiser SSH, rendant alors SSH logiciel propriétaire.<br>
 L'évolution du nombre d'utilisateurs de SSH est exponentielle et atteint les 2 millions dès l'an 2000.<br>
-En 2006, la seconde version de SSH est mise en place et est adoptée comme standard. SSH2 vient pallier certains manques de sécurité de SSH1 mais surtout ajouter des fonctionnalitéss comme la possibilité d'avoir plusieurs session SSH sur le port 22.<br>
+En 2006, la seconde version de SSH est mise en place et est adoptée comme standard. SSH2 vient pallier certains manques de sécurité de SSH1 mais surtout ajouter des fonctionnalitéss comme la possibilité d'avoir plusieurs sessions SSH sur le port 22.<br>
 Afin de permettre à tout le monde d'utiliser ce protocole, une version open source a également été créée, OpenSSH. Dès 2005, OpenSSH est installé par défaut sur la plupart des systèmes d'exploitation.
 
 ## Utilisation de SSH
-Les principaux cas d'utilsiation de SSH sont : 
+Les principaux cas d'utilisation de SSH sont : 
 - Gestion de serveurs distants
 - Transfert sécurisé de fichiers (SCP ou SFTP)
 - Connexion sécurisée entre deux ordinateurs
@@ -48,8 +48,8 @@ Il existe deux méthodes pour se connecter à distance avec SSH :
 La première étant similaire à Telnet, ne sera pas décrite. ```ssh user@server``` puis introduire le mot de passe. <br>
 
 <br>
-Pour mettre en place la communication par clés, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour se faire est ```ssh-keygen -t rsa -b 4096```.<br> Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits. Lors de la création de la clé, il est possible de spécifier un mot de passe pour la clé.<br>
-Il faut ensuite copier la clé publique sur le serveur via la commande bash ```ssh-copy-id -i ~/.ssh/id_rsa.pub user@server``` où user représente l'utilisateur  et server l'adresse ip ou nom du serveur.<br>
+Pour mettre en place la communication par clés, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour ce faire est ```ssh-keygen -t rsa -b 4096```.<br> Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits. Lors de la création de la clé, il est possible de spécifier un mot de passe pour la clé.<br>
+Il faut ensuite copier la clé publique sur le serveur via la commande bash ```ssh-copy-id -i ~/.ssh/id_rsa.pub user@server``` où user représente l'utilisateur  et server l'adresse ip ou le nom du serveur.<br>
 Une fois ces deux opérations faites, on peut tester sa connexion via ```ssh user@server```, dans le cas où l'on a indiqué un mot de passe pour la clé, il nous est demandé, ensuite, nous nous trouvons connecté sur le serveur sans avoir à taper de mot de passe.
 
 

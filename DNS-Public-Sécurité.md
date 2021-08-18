@@ -17,9 +17,9 @@ Envoie beaucoup d'informations au serveur pour qu'il soit surchargé et donc que
 
 ```apt-get install bind9 bind9-doc dnsutils net-tools```
 
-Limiter le transfert de zone : 
+- Limiter le transfert de zone : 
 
-- Ajouter dans ```named.conf.options``` l'option 
+Ajouter dans ```named.conf.options``` l'option 
 ```allow-transfer {none;};``` 
 pour éviter le transfert de zone.
 

@@ -4,11 +4,12 @@ Chaque employé doit disposer de sa propre adresse e-mail au format `nom.prenom@
 - La première contact@woodytoys.be, qui redirige le mail vers la secrétaire
 - La seconde b2b@woodytoys.be, qui redirige le mail vers les commerciaux.
 <br>
+
 # Besoins fonctionnels
-- Serveur mail sous linux SMTP, POP, IMAP (MTA)
-- Adresses mails individuelles
-- Adresses mails de référence
-- Possibilité d'envoyer et recevoir des mails depuis l'intérieur et l'extérieur
+* Serveur mail sous linux SMTP, POP, IMAP (MTA)
+* Adresses mails individuelles
+* Adresses mails de référence
+* Possibilité d'envoyer et recevoir des mails depuis l'intérieur et l'extérieur
 
 # Solutions possibles
 

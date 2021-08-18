@@ -1,6 +1,7 @@
 # Schéma réseau
 ## Schéma
-![Réseau](https://user-images.githubusercontent.com/50208294/129965866-92bdf055-5e72-45fa-a660-a3809dc638c6.png)
+![Réseau](https://user-images.githubusercontent.com/50208294/129966697-768623c5-28f9-409b-babd-979f2708792b.png)
+
 
 ## Explications
 Pour le schéma réseau, nous avons divisé notre réseau en 3 parties : DMZ, Zone interne et Réseau interne. 

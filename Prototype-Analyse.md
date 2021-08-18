@@ -1,6 +1,6 @@
 # Schéma réseau
 ## Schéma
-![Réseau](https://user-images.githubusercontent.com/50208294/129966697-768623c5-28f9-409b-babd-979f2708792b.png)
+![Réseau](https://user-images.githubusercontent.com/50208294/129967405-e7571fd0-3595-4a07-a31f-258c805ee29f.png)
 
 
 ## Explications
@@ -17,17 +17,18 @@ Le plan d'adressage est le suivant
 
 * La zone DMZ est composé d'adresses en 172.16.1.X
 Chaque service dispose de sa propre adresse : 
-   > - Le site b2b : 172.16.1.1
-   > - Le site vitrine : 172.16.1.2
-   > - Le service mail : 172.16.1.3
-   > - Le SOA externe : 172.16.1.4
-   > - Le service VoIP : 172.16.1.5
+   > - Le site b2b : 172.16.1.2
+   > - Le site vitrine : 172.16.1.3
+   > - Le service mail : 172.16.1.4
+   > - Le SOA externe : 172.16.1.5
+   > - Le service VoIP : 172.16.1.6
 
 * La zone interne est composée d'adresses en 192.168.0.X
 Chaque service dispose de sa propre adresse au sein du VLAN 0 : 
-   > - La base de données : 192.168.0.1
    > - Le SOA interne : 192.168.0.2
    > - Le site ERP : 192.168.0.3
+   > - La e réspmveur : 192.168.0.4
+   > - La base de données : 192.168.0.5
 * Le réseau interne est composé d'adresses en 192.168.X.Y
 Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une autre entreprise. Chaque service dispose de son propre VLAN. Le nombre total d'adresses autorisé par VLAN est de 254, ce qui est largement suffisant pour subvenir à une fusion.
    > - Le VLAN 01 est attribué à la direction
@@ -45,7 +46,7 @@ Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une 
 
 # Schéma prototype
 ## Schéma
-![proto](https://user-images.githubusercontent.com/50208294/129965963-442201b9-66d5-40df-bc45-3d9163815dcb.png)
+![proto](https://user-images.githubusercontent.com/50208294/129967401-1fc2fd0d-a5d5-4fe9-a42d-9ff2259fbff1.png)
 
 ## Explications
 Afin de pouvoir bien dissocier les éléments accessibles depuis l'extérieur et l'intérieur, nous avons décidé de mettre toute la DMZ dans un seul et même VPS (celui de Gaëtan) qui sera sécurisé le plus possible.

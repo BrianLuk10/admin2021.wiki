@@ -21,14 +21,14 @@ On s'identifie au SSH via un mot de passe ou un échange de clé public/privé.
 
 Répartition des différents analyses, configurations, documentations et sécurisation pour chaque membre.
 
-### 26 juillet 2021
+### 20 juillet 2021
 
 Commencement du projet, à 2 (Gaëtan et Brian, pas de nouvelle de Gaël), : 
 
 - Gaëtan a fait les différents schémas des prototypes
 - Brian fait ses analyses (VoIP et Web public)
 
-### 27 juillet 2021
+### 24 juillet 2021
 
 Gaëtan a fini les schémas et commence la configuration du Web public et Brian commence la configuration du DNS public
 

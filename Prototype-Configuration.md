@@ -8,7 +8,12 @@ Les commits sont séparés entre les différents membres du groupe. Gros problè
 
 # Vps 
 
-Nous avons crée des comptes autre que root, un commun pour nous, un compte pour Madame Van Den Schriek. On s'identifie au SSH via un mot de passe ou un échange de clé public/privé.
+Nous avons crée des comptes autre que root : 
+- le compte root
+- un commun pour nous
+- un compte pour Madame Van Den Schriek
+
+On s'identifie au SSH via un mot de passe ou un échange de clé public/privé.
 
 # Avancement
 

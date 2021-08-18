@@ -18,3 +18,5 @@ Fichier de configuration, permet de définir les access-lists, d'activer ou non 
 Contient des directives et des ressources records.
 ![db](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/db%20tm1-5.png)
 
+# Responsable
+Brian : https://youtu.be/fBbrxJKzz0U

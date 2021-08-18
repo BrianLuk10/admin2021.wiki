@@ -26,23 +26,53 @@ Exim est un logiciel libre pouvant jouer le rôle de Mail Transfert Agents. Il e
 
 
 ## Dovecot
-
+Logiciel libre utilisé comme complément à Postix afin de fournir un support POP3 et IMAP au serveur mail. Il est très axé sur la sécurité et supporte le SSL, plusieurs méthodes d'authentification ainsi que l'IPv6. Il est le service IMAP le plus utilisé.
 
 
 # Comparatif
-
+|          | Accessibilité |      Licence     |       Support       |    Protocoles    |                   Avantages                  |                  Désavantages                  | Documentation |
+|:--------:|:-------------:|:----------------:|:-------------------:|:----------------:|:--------------------------------------------:|:----------------------------------------------:|:-------------:|
+| Postfix  | Open source   | Libre IBM        | Unix Mac OS         | SMTP             | - Sécurité des spams - Simple à configurer   | - Peu de personnalisation - Pas de IMAP / POP3 | Complète      |
+| Sendmail | Open source   | Sendmail license | Unix                | SMTP             | - Portabilité - Simple à configurer          | - Sécurité - Lent                              | Correcte      |
+| Exim     | Open source   | GNU GPL          | Unix Mac OS Windows | SMTP IMAP / POP3 | - Beaucoup de configuration - Robuste        | - Pas de load balancing                        | Faible        |
+| Dovecot  | Open source   | MIT LGPL         | Unix Mac OS         | IMAP / POP3      | - Complément à Postfix - Support IPv6 et SSL |                                                | Correcte      |
 
 
 # Choix
-
+Nous avons décidé d'utiliser Postfix avec Dovecot. Ce choix se justifie dans un premier temps par la quantité et qualité de documentation disponible afin de paramétrer au mieux ce service mail. De plus, ces deux serveurs de mail sont open source et gratuit. Ils présentent nativement des éléments de sécurité.<br>
+La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dovecot pour l'IMAP et la consultation des mails depuis l'intérieur ou l'éxtérieur de la société ; nous permettra de garantir un service mail fiable et complet pour la société WoodyToys.
 
 
 # Éléments à configurer
-
+[ ] Ajout d'un RR de type MX dans le DNS
+[ ] Installation de Postfix
+[ ] Configuration de Postfix
+[ ] Test d'envoi de mails
+[ ] Installation de Dovecot
+[ ] Configuration de Dovecot
+[ ] Test de réception de mails
+[ ] Création des adresses mails employés et de référence
+[ ] Chiffrement des mails
+[ ] Anti-spam
 
 
 # Sources
-
+- https://www.linuxlinks.com/best-free-open-source-email-servers/ , consulté le 10 août 2021
+- https://www.linuxlinks.com/Exim/ , consulté le 10 août 2021
+- https://fr.wikipedia.org/wiki/Exim , consulté le 10 août 2021
+- https://www.exim.org/docs.html , consulté le 10 août 2021
+- https://www.linuxlinks.com/Postfix/ , consulté le 10 août 2021
+- https://fr.wikipedia.org/wiki/Postfix , consulté le 10 août 2021
+- http://www.postfix.org/documentation.html , consulté le 10 août 2021
+- https://wiki.debian-fr.xyz/Configuration_d%27un_serveur_mail_avec_Postfix , consulté le 10 août 2021
+- https://www.linuxlinks.com/Dovecot/ , consulté le 10 août 2021
+- https://fr.wikipedia.org/wiki/Dovecot#Fonctionnalit%C3%A9s , consulté le 10 août 2021
+- https://doc.dovecot.org/ , consulté le 10 août 2021
+- https://antoinepernot.fr/data/Documentation%20mail.pdf , consulté le 10 août 2021
+- https://www.linuxlinks.com/Sendmail/  , consulté le 10 août 2021
+- https://fr.wikipedia.org/wiki/Sendmail , consulté le 10 août 2021
+- https://www.proofpoint.com/us/products/email-protection/open-source-email-solution , consulté le 10 août 2021
+- http://www.yolinux.com/TUTORIALS/Sendmail.html , consulté le 10 août 2021
 
 
 

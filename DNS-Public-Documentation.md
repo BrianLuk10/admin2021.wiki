@@ -36,6 +36,18 @@ Vérifier si les fichiers de zone sont corrects :
 Vérifier si le fichier de configuration est correct : 
 ```named-checkconf <fichier de configuration>```
 
+
+# Ajout d'un Ressource Record
+
+Il faut ajouter dans le fichier de zone correspodant à l'adresse ip. Par exemple pour ajouter un site web erp. Il faut ajouter le record suivant : `erp IN A 51.210.42.17`. Le IN indique qu'il s'agit d'un record lié à internet, le A indique que cela mène à une adresse IPv4 que l'on donne juste après.<br>
+Il existe également des records de type : 
+- MX pour le mail
+- AAAA pour les adresses IPv6
+- NS pour les names servers
+- CNAME pour faire référence à un nom de domaine
+
+
+
 # Troubleshoot
 
 Vérification si l'hôte est joignable par ping : 

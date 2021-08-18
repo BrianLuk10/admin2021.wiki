@@ -21,7 +21,31 @@ Actuellement, telnet n'est plus installé par défaut sur les systèmes Linux, i
 
 
 # SSH
-En 1995, Tatu Ylönen a créé SSH dans sa première version afin de pallier au manque de sécurité de Telnet. SSH a été créé avec 
+## L'évolution de SSH1 à SSH2 et OpenSSH
+En 1995, Tatu Ylönen a créé SSH dans sa première version afin de pallier au manque de sécurité de Telnet. Créé dans un premier temps pour son usage personnel, il a rapidement été mis à dispotion en Open Source pour d'autre utilisateurs.<br>
+SSH se base également sur le protocole TCP mais utilise le port 22. <br>
+Dès décembre 1995, la société SSH Communications Security a été fondée afin de développer et commercialiser SSH, rendant alors SSH un logiciel propriétaire.<br>
+L'évlution du nombre d'utilisateur de SSH est exponnentielle et atteint les 2 millions dès l'an 2000.<br>
+En 2006, la seconde version de SSH est mise en place et est adoptée comme standard. SSH2 vient pallier certains manques de sécurité de SSH1 mais surtout ajouter des fonctionnalitéss comme la possibilité d'avoir plusieurs session SSH sur le port 22.<br>
+Afin de permettre à tout le monde d'utiliser ce protocole, une version open source a également été créée, OpenSSH. Dès 2005, il est installé par défaut sur la plupart des systèmes d'exploitation.
+
+## Utilisation de SSH
+Les principaux cas d'utilsiation de SSH sont : 
+- Gestion de serveurs distants
+- Transfert de fichiers sécurisé
+- Connexion entre deux ordinateurs sécurisée
+- Télémaintenance d’autres ordinateurs
+
+## Principe de fonctionnement
+Il existe deux méthodes pour se connecter à distance avec SSH : 
+* La première consiste à se connecter au moyen d'un identifiant et d'un mot de passe
+* La seconde au moyen d'un échange de clés
+
+<br>
+La première étant similaires à Telnet, ne sera pas décrite.
+<br>
+Pour mettre en place la communication par clé, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour se faire est `ssh-keygen -t rsa -b 4096` . Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits.
+
 
 
 

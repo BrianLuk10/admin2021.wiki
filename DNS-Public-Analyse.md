@@ -21,18 +21,13 @@ Unbound : écrit en java puis réécrit en C, utilise les dernières technologie
 
 ## Choix de la solution
 
-Bind9 car il s'agit du service le plus utilisé, est plutôt simple à configurer et il existe beaucoup de solutions si on a des problèmes. L'installation est rapide et simple car le service peut être distribuer dans les plateformes linux et UNIX.
+Bind9 car il s'agit du service le plus utilisé, est plutôt simple à configurer et il existe beaucoup de solutions si on a des problèmes. L'installation est rapide et simple car le service peut être distribué dans les plateformes Linux et UNIX.
 
 ## Configuration
 
-Installer Bind9
-
-Créer un container Docker
-
-Changer les fichiers pour que cela corresponde (named.conf)
-
-Créer le fichier de la zone et la configurer
-
-Vérifier si tout est correcte avec la commande ```named-checkzone```
-
-Vérifier si le SOA fonctionne avec la commande ```dig``` ou ```nslookup```
+- [X] Installer Bind9
+- [X] Créer un container Docker
+- [X] Changer les fichiers pour que cela corresponde (named.conf)
+- [X] Créer le fichier de la zone et la configurer
+- [X] Vérifier si tout est correcte avec la commande ```named-checkzone```
+- [X] Vérifier si le SOA fonctionne avec la commande ```dig``` ou ```nslookup```

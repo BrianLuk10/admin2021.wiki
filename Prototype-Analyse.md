@@ -1,6 +1,6 @@
 # Schéma réseau
 ## Schéma
-![Réseau](https://user-images.githubusercontent.com/50208294/127876582-a5dafbaa-452a-4df7-b35b-a8a8704ec25d.png)
+![Réseau](https://user-images.githubusercontent.com/50208294/129965866-92bdf055-5e72-45fa-a660-a3809dc638c6.png)
 
 ## Explications
 Pour le schéma réseau, nous avons divisé notre réseau en 3 parties : DMZ, Zone interne et Réseau interne. 
@@ -44,7 +44,7 @@ Cela va permettre de pouvoir ajouter des utilisateurs en cas de fusion avec une 
 
 # Schéma prototype
 ## Schéma
-![proto](https://user-images.githubusercontent.com/50208294/127876573-79ae8b4f-18e1-4719-af15-fb174c019bd0.png)
+![proto](https://user-images.githubusercontent.com/50208294/129965963-442201b9-66d5-40df-bc45-3d9163815dcb.png)
 
 ## Explications
 Afin de pouvoir bien dissocier les éléments accessibles depuis l'extérieur et l'intérieur, nous avons décidé de mettre toute la DMZ dans un seul et même VPS (celui de Gaëtan) qui sera sécurisé le plus possible.

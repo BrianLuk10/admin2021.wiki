@@ -44,16 +44,16 @@ La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dov
 
 
 # Éléments à configurer
-- [ ] Ajout d'un RR de type MX dans le DNS
-- [ ] Installation de Postfix
-- [ ] Configuration de Postfix
-- [ ] Test d'envoi de mails
-- [ ] Installation de Dovecot
-- [ ] Configuration de Dovecot
-- [ ] Test de réception de mails
+- [x] Ajout d'un RR de type MX dans le DNS
+- [x] Installation de Postfix
+- [x] Configuration de Postfix
+- [x] Test d'envoi de mails
+- [x] Installation de Dovecot
+- [x] Configuration de Dovecot
+- [x] Test de réception de mails
 - [ ] Création des adresses mails employés et de référence
 - [ ] Chiffrement des mails
-- [ ] Anti-spam
+- [x] Anti-spam
 
 
 # Sources

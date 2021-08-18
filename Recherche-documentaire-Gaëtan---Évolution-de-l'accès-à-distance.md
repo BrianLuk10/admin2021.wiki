@@ -19,7 +19,10 @@ Actuellement, telnet n'est plus installé par défaut sur les systèmes Linux, i
 
 
 ## Principe de fonctionnement
-/!\
+Pour se connecter à un serveur distant sans mot de passe : ```telnet server```. <br>
+Pour se connecter à un serveur en utilisant un mot de passe : ```telnet -l username serveur```. Le mot de passe nous est alors demandé.<br>
+Dans le cas où l'on veut se connecter sur un autre port : ```telnet server XXXX``` où XXXX représente le numéro de port.<br>
+
 
 # Rlogin
 
@@ -48,13 +51,22 @@ Il existe deux méthodes pour se connecter à distance avec SSH :
 <br>
 La première étant similaires à Telnet, ne sera pas décrite.
 <br>
-Pour mettre en place la communication par clé, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour se faire est `ssh-keygen -t rsa -b 4096` . Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits.
+Pour mettre en place la communication par clé, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour se faire est ```ssh-keygen -t rsa -b 4096``` . Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits. Lors de la création de la clé, il est possible de spécifier un mot de passe pour la clé.<br>
+Il faut ensuite copier la clé publique sur le serveur via la commande ```ssh-copy-id -i ~/.ssh/id_rsa.pub user@server``` où user représente l'utilisateur  et server l'adresse ip ou nom du serveur.<br>
+Une fois ces deux opérations faites, on peut tester sa connexion via ```ssh user@server```, dans le cas où l'on a indiqué un mot de passe pour la clé, il nous est demandé, ensuite, nous nous trouvons connecté sur le serveur sans avoir à taper de mot de passe.
 
 
 
 
 # Comparatif
-
+|                              |                Telnet                |                  SSH                 |
+|------------------------------|:------------------------------------:|:------------------------------------:|
+| But initial                  | Se connecter à des systèmes distants | Se connecter à des systèmes distants |
+| Protocole                    | TCP                                  | TCP                                  |
+| Port                         | 23                                   | 22                                   |
+| Sécurité                     | Tout en clair                        | Hautement sécurisé                   |
+| Mécanisme d'authentification | Mot de passe                         | Mot de passe Clé publique / privée   |
+| Environnement d'utilisation  | Réseaux privés non liés à internet   | Tous réseaux                         |
 
 
 
@@ -67,4 +79,5 @@ Pour mettre en place la communication par clé, il faut dans un premier temps g�
 * https://fr.wikipedia.org/wiki/Telnet
 * https://fr.sawakinome.com/articles/protocols/difference-between-ssh-and-telnet.html
 * http://www.ordinateur.cc/r%C3%A9seaux/FTP-et-Telnet/66458.html
+* https://www.computerhope.com/unix/utelnet.htm#examples
 

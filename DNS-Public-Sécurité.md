@@ -54,7 +54,7 @@ cela va créer un fichier de zone .signed
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec.png)
 
-Autre preuve avec super tool : 
+Autre moyen pour verifier le DNSSEC avec mxtoolbox : 
 
 ![dnssec](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/dnssec%202.png)
 

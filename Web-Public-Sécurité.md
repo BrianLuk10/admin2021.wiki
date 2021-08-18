@@ -37,3 +37,6 @@ La base de données est protégée de trois manières différentes.<br>
 Dans un premier temps, le site b2b se connecte avec un utilisateur propre qui n'a comme permission que la seule lecture sur la table 'clients'.<br>
 Dans un second temps, la base de données n'est pas accessible depuis le port 3306 mais le 3316, afin d'éviter des attaques par brute force.<br>
 Dans un troisième temps, l'utilisateur root ne peut se connecter que depuis un terminal sur la machine hôte et non depuis l'extérieur.
+
+# Responsable
+Gaëtan : https://youtu.be/P37jY4widyg

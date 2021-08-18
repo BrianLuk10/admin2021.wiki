@@ -17,3 +17,12 @@ Configurez le main.cf de Postfix et ajouter `home_mailbox = Maildir/` pour que l
 Créez des utilisateurs avec adduser.
 
 Envoyez des mails avec la commande `# echo "<Le contenu du mail>" | mail -s "<sujet>" user@monDomaine.com`
+
+Les mails sont stocké dans le dossier `Maildir/new/` de l'utilisateur, pour les lire, utiliser la commande `sudo cat <chiffre>.<nom de domaine>`
+
+![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/preuve%20mail%201.png)
+
+on peut également recevoir les emails des autres domaines : 
+
+![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/preuve%20mail%202.png)
+

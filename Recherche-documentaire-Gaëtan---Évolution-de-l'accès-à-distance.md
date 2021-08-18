@@ -19,7 +19,7 @@ Actuellement, Telnet n'est plus installé par défaut sur les systèmes Linux, i
 
 
 ## Principe de fonctionnement
-Pour se connecter à un serveur distant sans mot de passe : ```telnet server```. <br>
+Pour se connecter à un serveur distant sans mot de passe : `telnet server`. <br>
 Pour se connecter à un serveur en utilisant un mot de passe : ```telnet -l username serveur```. Le mot de passe nous est alors demandé.<br>
 Dans le cas où l'on veut se connecter sur un autre port : ```telnet server XXXX``` où XXXX représente le numéro de port.<br>
 

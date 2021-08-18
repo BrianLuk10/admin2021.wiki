@@ -1,22 +1,5 @@
-# Fichiers de configuration
-Les fichiers de configuration de l'intranet se trouvent dans le répertoire [Sites/Interne/](https://github.com/BrianLuk10/admin2021/tree/main/Sites/Interne).
-```
-Interne
-|-html
-|  |-index.php
-|-sites-available
-|  |-erp.conf
-|-Dockerfile
-```
 
-Les fichiers de configuration de la base de données se trouvent dans le répertoire [BDD](https://github.com/BrianLuk10/admin2021/tree/main/BDD)
-```
-BDD
-|-Dockerfile
-|-woodytoys.sql
-```
-
-#Configuration
+# Configuration
 
 ## L'ERP
 Il est basé sur une image php:7.2-apache car il doit pouvoir exécuter du code permettant de se connecter à la base de données.

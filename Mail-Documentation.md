@@ -48,3 +48,6 @@ Les mails sont stocké dans le dossier `Maildir/new/` de l'utilisateur, pour les
 on peut également recevoir les emails des autres domaines : 
 
 ![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/preuve%20mail%202.png)
+
+# Reponsable 
+Brian : https://youtu.be/aUDkOFx03s8

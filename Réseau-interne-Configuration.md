@@ -4,6 +4,8 @@ Les fichiers de configuration de l'intranet se trouvent dans le répertoire [Sit
 Interne
 |-html
 |  |-index.php
+|-sites-available
+|  |-erp.conf
 |-Dockerfile
 ```
 

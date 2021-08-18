@@ -37,3 +37,6 @@ BIND : Nous avons décidé de partir sur Bind car il s'agit d'un serveur DNS gra
 APACHE : Nous avons choisi Apache car celui-ci est plus polyvalent que Nginx, le serveur est également configurable assez facilement, possède une documentation complète. De plus comme nous avons déjà utilisé Apache, nous aurons moins de problème à configurer celui-ci. De plus l'avantage de celui-ci comparé à Nginx est qu'elle supporté sur tout les OS. Nginx est "trop" performant pour ce dont on a besoin.
  
 MySQL : Nous avons besoin d'un base de donnée facile à implémenter, notre choix s'est porté sur Mysql que nous connaissons très bien. De plus, celui-ci est performant et possède une documentation très complète.
+
+# Responsable
+Brian : https://youtu.be/120NV463r-I

@@ -43,5 +43,5 @@ Affichage des logs soit en dehors du docker avec `docker logs intranet`, soit de
 - /var/log/apache2/access.log
 - /var/log/apach2/error.log
 
-Pour déterminer si le site est toujours en ligne, on peut d'abord vérifier qu'il soit atteignable avec la commande ping erp.tm1-5.ephec-ti.be, si l'adresse IP n'est pas résolue vers 192.168.0.3, c'est qu'il y a un problème de DNS interne. Si l'IP est correcte, c'est que notre container contenant notre intranet à un problème.
+Pour déterminer si le site est toujours en ligne, on peut d'abord vérifier qu'il soit atteignable avec la commande `ping erp.tm1-5.ephec-ti.be`, si l'adresse IP n'est pas résolue vers 192.168.0.3, c'est qu'il y a un problème de DNS interne. Si l'IP est correcte, on peut regarder ce que nous renvoie le site via la commande `curl erp.tm1-5.ephec-ti.be`. Si cela nous retourne une erreur ou rien du tout, c'est que notre container contenant notre intranet à un problème.
 

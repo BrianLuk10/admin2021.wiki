@@ -41,3 +41,6 @@ Pour la base de donnée, nous avions besoin d'un base de donnée facile à imple
 
 - [https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/](https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/)
 - [https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.](https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20différence%20entre%20Apache,requêtes%20pour%20un%20seul%20thread.)
+
+# Responsable 
+Brian : https://youtu.be/tUJRkA5LXS8

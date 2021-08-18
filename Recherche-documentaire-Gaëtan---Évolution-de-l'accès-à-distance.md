@@ -45,7 +45,8 @@ Il existe deux méthodes pour se connecter à distance avec SSH :
 * La seconde au moyen d'un échange de clés
 
 <br>
-La première étant similaire à Telnet, ne sera pas décrite.
+La première étant similaire à Telnet, ne sera pas décrite. ```ssh user@server``` puis introduire le mot de passe. <br>
+
 <br>
 Pour mettre en place la communication par clés, il faut dans un premier temps générer une clé publique et une clé privée sur l'ordinateur client. La commande pour se faire est `ssh-keygen -t rsa -b 4096` . Cela va créer une clé avec le protocole de sécurisation RSA2 de 4096 bits. Lors de la création de la clé, il est possible de spécifier un mot de passe pour la clé.<br>
 Il faut ensuite copier la clé publique sur le serveur via la commande bash `ssh-copy-id -i ~/.ssh/id_rsa.pub user@server` où user représente l'utilisateur  et server l'adresse ip ou nom du serveur.<br>

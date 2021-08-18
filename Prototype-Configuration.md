@@ -1,4 +1,4 @@
-# Configuration
+# Github
 
 Séparation des différents types de configuration dans l'arborescence des fichiers, chaque commit a des commentaires pour expliquer les changements
 ![arborescence](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/arborescence%20des%20fichier.png)
@@ -6,7 +6,11 @@ Les commits sont séparés entre les différents membres du groupe. Gros problè
 
 ![commit](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/probleme%20de%20commit.png)
 
-## Avancement
+# Vps 
+
+Nous avons crée des comptes autre que root, un commun pour nous, un compte pour Madame Van Den Schriek. On s'identifie au SSH via un mot de passe ou un échange de clé public/privé.
+
+# Avancement
 
 ### 24 juin 2021
 
@@ -39,3 +43,7 @@ Gaëtan a fini la liaison entre la base de données et le site web b2b. Ainsi qu
 ### 15 août 2021
 
 Gaëtan a fini la VoIP
+
+### 18 août 2021 
+
+Brian fini le mail

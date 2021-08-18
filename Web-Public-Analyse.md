@@ -10,7 +10,7 @@ Le client a besoin d'un service Web qui héberge 3 sites :
 
 - serveur de base de données (MySQL)
 - serveur web compatible avec PHP
-- serveur http
+- serveur http/https
 - 2 sites (b2b et www)
 - mise en place d'un site vitrine
 - mise en place d'un site dynamique avec une connexion à la base de données pour les revendeurs

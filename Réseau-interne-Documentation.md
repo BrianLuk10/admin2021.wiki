@@ -42,4 +42,6 @@ Pour importer une sauvegarde : `mysql -u root -p woodytoys < woodytoys.sql`
 Affichage des logs soit en dehors du docker avec `docker logs intranet`, soit depuis l'intérieur du docker dans les fichiers :
 - /var/log/apache2/access.log
 - /var/log/apach2/error.log
+
 Pour déterminer si le site est toujours en ligne, on peut d'abord vérifier qu'il soit atteignable avec la commande ping erp.tm1-5.ephec-ti.be, si l'adresse IP n'est pas résolue vers 192.168.0.3, c'est qu'il y a un problème de DNS interne. Si l'IP est correcte, c'est que notre container contenant notre intranet à un problème.
+

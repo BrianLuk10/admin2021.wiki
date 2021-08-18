@@ -35,10 +35,11 @@ C'est dans ce fichier que l'on va définir ce qu'il se passe lorsque quelqu'un a
 
 La première chose est d'accepter l'appel sur le serveur "Answer", la seconde est d'appeller l'utilisateur que l'on tente de joindre "Dial" avec une option pour le time out en cas de non-réponse. S'il n'y a pas eu de réponse, la troisième chose est d'envoyer vers la boîte vocale de l'utilisateur. La dernière chose est de raccrocher l'appel.<br>
 Afin de réaliser ce dial plan, nous nous sommes basés sur les instructions du cahier des charges.<br>
-La méthode utilisée n'est pas la meilleure car nous définissons pour chaque personne quelles actions il peut faire; cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquat.
+La méthode utilisée n'est pas la meilleure car nous définissons pour chaque personne quelles actions elle peut faire; cependant cela nous permet de bien respecter chaque demande du cachier des charges. Une version simplifiée du dialplan en utilisant les masques pour les numéros serait plus adéquate.
 
 ## voicemail.conf
 C'est dans ce fichier que l'on va définir les prorpiétés des messageries des utilisateurs.
+
 ![voicemailconf](https://user-images.githubusercontent.com/50208294/129719175-b48fd241-96da-455c-b5da-7ec8cb2b90d5.PNG)
 
 ## rtp.conf

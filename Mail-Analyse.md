@@ -39,8 +39,8 @@ Logiciel libre utilisé comme complément à Postix afin de fournir un support P
 
 
 # Choix
-Nous avons décidé d'utiliser Postfix avec Dovecot. Ce choix se justifie dans un premier temps par la quantité et qualité de documentation disponible afin de paramétrer au mieux ce service mail. De plus, ces deux serveurs de mail sont open source et gratuit. Ils présentent nativement des éléments de sécurité.<br>
-La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dovecot pour l'IMAP et la consultation des mails depuis l'intérieur ou l'éxtérieur de la société ; nous permettra de garantir un service mail fiable et complet pour la société WoodyToys.
+Nous avons décidé d'utiliser Postfix avec Dovecot. Ce choix se justifie dans un premier temps par la quantité et la qualité de la documentation disponible afin de paramétrer au mieux ce service mail. De plus, ces deux serveurs de mail sont open source et gratuits. Ils présentent nativement des éléments de sécurité.<br>
+La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dovecot pour l'IMAP et la consultation des mails depuis l'intérieur ou l'extérieur de la société nous permettra de garantir un service mail fiable et complet pour la société WoodyToys.
 
 
 # Éléments à configurer

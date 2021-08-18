@@ -30,6 +30,7 @@ Pour les solutions des serveurs http, les 2 plus connus sont Apache et NGINX :
 ### Choix de la solution
 
 Nous avons décidé de choisir Apache car il nous semble être une meilleure solution pour des petits sites contrairement à NGINX qui est plus destiné aux grands projets web, de plus; Apache est capable de faire tourner des sites statiques et surtout dynamiques à lui seul. Enfin, Apache est connu pour sa polyvalence et sa facilité d'utilisation ainsi que pour posséder une grande documentation. 
+Pour la base de donnée, nous avions besoin d'un base de donnée facile à implementer, notre choix s'est porté sur Mysql que nous connaissons très bien. De plus, celui-ci est performant et possède une documentation très complète.
 
 ## Éléments de configuration
 

@@ -15,3 +15,6 @@ les mails peuvent être envoyé avec la commande `echo "corps du mail" | mail -s
 ![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/test%20mail%202.png)
 
 ![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/preuve%20mail%201.png)
+
+# Responsable 
+Brian : https://youtu.be/qNu92ALmypg

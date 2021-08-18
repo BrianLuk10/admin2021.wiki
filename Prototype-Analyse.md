@@ -70,3 +70,6 @@ Les ports ouverts sur les différents VPS sont :
 # Déploiement en production
 Afin de faciliter le déploiement en usine, un maximum de services sera dockerisé pour pouvoir les déployer en une ligne de commande.
 
+# Responsable
+Gaëtan : https://youtu.be/C5K_CMHEx6w
+

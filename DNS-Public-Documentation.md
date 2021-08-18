@@ -55,3 +55,6 @@ avec les commandes ```ping <adresse ip>```, ```dig <adresse ip>``` ou ```nslooku
 
 - ping montre si l'adresse est atteignable
 - nslookup et dig sont similaires mais dig montre beaucoup plus d'informations (à utiliser de préférence plutôt que le nslookup).
+
+# Responsable
+Gaëtan : https://youtu.be/3rYzP_8mFFg

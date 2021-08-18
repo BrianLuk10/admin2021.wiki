@@ -32,10 +32,10 @@ Logiciel libre utilisé comme complément à Postix afin de fournir un support P
 # Comparatif
 |          | Accessibilité |      Licence     |       Support       |    Protocoles    |                   Avantages                  |                  Désavantages                  | Documentation |
 |:--------:|:-------------:|:----------------:|:-------------------:|:----------------:|:--------------------------------------------:|:----------------------------------------------:|:-------------:|
-| Postfix  | Open source   | Libre IBM        | Unix Mac OS         | SMTP             | - Sécurité des spams - Simple à configurer   | - Peu de personnalisation - Pas de IMAP / POP3 | Complète      |
-| Sendmail | Open source   | Sendmail license | Unix                | SMTP             | - Portabilité - Simple à configurer          | - Sécurité - Lent                              | Correcte      |
-| Exim     | Open source   | GNU GPL          | Unix Mac OS Windows | SMTP IMAP / POP3 | - Beaucoup de configuration - Robuste        | - Pas de load balancing                        | Faible        |
-| Dovecot  | Open source   | MIT LGPL         | Unix Mac OS         | IMAP / POP3      | - Complément à Postfix - Support IPv6 et SSL |                                                | Correcte      |
+| Postfix  | Open source   | Libre IBM        | Unix Mac OS         | SMTP             | - Sécurité des spams <br> - Simple à configurer   | - Peu de personnalisation <br> - Pas de IMAP / POP3 | Complète      |
+| Sendmail | Open source   | Sendmail license | Unix                | SMTP             | - Portabilité <br> - Simple à configurer          | - Sécurité <br> - Lent                              | Correcte      |
+| Exim     | Open source   | GNU GPL          | Unix Mac OS Windows | SMTP IMAP / POP3 | - Beaucoup de configuration  <br> - Robuste        | - Pas de load balancing                        | Faible        |
+| Dovecot  | Open source   | MIT LGPL         | Unix Mac OS         | IMAP / POP3      | - Complément à Postfix <br> - Support IPv6 et SSL |                                                | Correcte      |
 
 
 # Choix
@@ -44,16 +44,16 @@ La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dov
 
 
 # Éléments à configurer
-[ ] Ajout d'un RR de type MX dans le DNS
-[ ] Installation de Postfix
-[ ] Configuration de Postfix
-[ ] Test d'envoi de mails
-[ ] Installation de Dovecot
-[ ] Configuration de Dovecot
-[ ] Test de réception de mails
-[ ] Création des adresses mails employés et de référence
-[ ] Chiffrement des mails
-[ ] Anti-spam
+- [ ] Ajout d'un RR de type MX dans le DNS
+- [ ] Installation de Postfix
+- [ ] Configuration de Postfix
+- [ ] Test d'envoi de mails
+- [ ] Installation de Dovecot
+- [ ] Configuration de Dovecot
+- [ ] Test de réception de mails
+- [ ] Création des adresses mails employés et de référence
+- [ ] Chiffrement des mails
+- [ ] Anti-spam
 
 
 # Sources

@@ -34,6 +34,6 @@ Pour les services internes, nous devons mettre en place:
 
 BIND : Nous avons décidé de partir sur Bind car il s'agit d'un serveur DNS gratuit et libre qui possède une documentation complète et qui est également facilement configurable. Elle fournit beaucoup d'outil comme le DNSSEC, l'IPv6. Bind peut également servir de serveur de nom faisant autorité et faisant récursif. Bind est conçu pour les systèmes UNIX mais a subit beaucoup d'évolution et est maintenant compatible sur de nombreux système.
 
-APACHE : Nous avons choisi Apache car celui-ci est plus polyvalent que Nginx, le serveur est également configurable assez facilement, possède une documentation complète. De plus comme nous avons déjà utilisé Apache, nous aurons moins de problème à configurer celui-ci. De plus l'avantage de celui-ci comparé à NGinx est qu'elle supporté sur tout les OS.
-
-MySQL : Nous avons besoin d'un base de donnée facile à implementer, notre choix s'est porté sur Mysql que nous connaissons très bien. De plus, celui-ci est performant et possède une documentation très complète.
+APACHE : Nous avons choisi Apache car celui-ci est plus polyvalent que Nginx, le serveur est également configurable assez facilement, possède une documentation complète. De plus comme nous avons déjà utilisé Apache, nous aurons moins de problème à configurer celui-ci. De plus l'avantage de celui-ci comparé à Nginx est qu'elle supporté sur tout les OS. Nginx est "trop" performant pour ce dont on a besoin.
+ 
+MySQL : Nous avons besoin d'un base de donnée facile à implémenter, notre choix s'est porté sur Mysql que nous connaissons très bien. De plus, celui-ci est performant et possède une documentation très complète.

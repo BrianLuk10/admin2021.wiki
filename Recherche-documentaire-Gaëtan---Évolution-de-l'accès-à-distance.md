@@ -63,7 +63,7 @@ Une fois ces deux opérations faites, on peut tester sa connexion via `ssh user@
 | Protocole                    | TCP                                  | TCP                                  |
 | Port                         | 23                                   | 22                                   |
 | Sécurité                     | Tout en clair                        | Hautement sécurisé                   |
-| Mécanisme d'authentification | Mot de passe                         | Mot de passe Clé publique / privée   |
+| Mécanisme d'authentification | Mot de passe                         | Mot de passe <br> Clé publique / privée   |
 | Environnement d'utilisation  | Réseaux privés non liés à internet   | Tous réseaux                         |
 
 

@@ -32,3 +32,7 @@ VPS de Gaëtan : <br>
 
 Nous pouvons également vérifier cela grace à NMAP avec la commande suivante : `nmap ns.tm1-5.ephec-ti.be`<br>
 ![namaptm1](https://user-images.githubusercontent.com/50208294/129947886-1289e67a-9a40-47f0-8511-e2d7736e011c.PNG)
+
+
+# Responsable
+Gaëtan : https://youtu.be/-8Ge79lkjPs

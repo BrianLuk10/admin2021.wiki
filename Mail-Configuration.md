@@ -12,7 +12,7 @@ Installation de Dovecot en IMAP et POP3 :
 
 Changez le hostname pour qu'il corresponde au nom de domaine.
 
-Configurez le main.cf de Postfix et ajouter `home_mailbox = Maildir/` pour que les mails soient envoyé dans le dossier Maildir de l'utilisateur
+Configurez le main.cf de Postfix et ajouter `home_mailbox = Maildir/` pour que les mails soient envoyés dans le dossier Maildir de l'utilisateur
 
 Créez des utilisateurs avec adduser.
 

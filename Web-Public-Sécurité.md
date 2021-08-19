@@ -39,4 +39,4 @@ Dans un second temps, la base de données n'est pas accessible depuis le port 33
 Dans un troisième temps, l'utilisateur root ne peut se connecter que depuis un terminal sur la machine hôte et non depuis l'extérieur.
 
 # Responsable
-Gaëtan : https://youtu.be/P37jY4widyg
+Gaëtan : https://youtu.be/P37jY4widyg ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EcqpWD-VqdhHswxt_UA4Bg0Bi2PH6P5RXC5x8kybYzAjKQ?e=K1l12h)

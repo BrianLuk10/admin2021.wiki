@@ -55,7 +55,7 @@ C'est dans ce fichier que l'on va définir quelles sont les différentes fonctio
 Dans notre cas, nous avons autorisé le transfert d'appel.
 
 # Responsable
-Gaëtan : https://youtu.be/0UXeHAzav0M
+Gaëtan : https://youtu.be/0UXeHAzav0M ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EdwzfAficN1Hq7TPEfkXl6EBGZcCJQuhcjr0oX6vsxxcMQ?e=h7beL7)
 
 
 

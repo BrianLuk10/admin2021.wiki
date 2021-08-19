@@ -47,4 +47,4 @@ Pour déterminer si le site est toujours en ligne, on peut d'abord vérifier qu'
 
 
 # Responsable
-Gaëtan : https://youtu.be/gtDEJ0oWKmw
+Gaëtan : https://youtu.be/gtDEJ0oWKmw ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/Ed1pQRDIzsVOihOwQBXVy7YBTjhlju0ghjJaaqeJ2USMnQ?e=zOTkqQ)

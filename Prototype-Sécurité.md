@@ -35,4 +35,4 @@ Nous pouvons également vérifier cela grace à NMAP avec la commande suivante :
 
 
 # Responsable
-Gaëtan : https://youtu.be/-8Ge79lkjPs
+Gaëtan : https://youtu.be/-8Ge79lkjPs ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EVu4B8X6MiBHlhmvW7y9gQgB7M7hc9oftCfURCml3OMHww?e=Fdh4LM)

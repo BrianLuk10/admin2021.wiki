@@ -70,7 +70,9 @@
 * https://www.cloudsavvyit.com/10528/how-to-use-docker-to-containerise-php-and-apache/
 * https://stackoverflow.com/questions/27937185/assign-static-ip-to-docker-container
 * https://docs.docker.com/config/containers/container-networking/
-* 
+* https://docs.docker.com/engine/reference/run/
+* https://stackoverflow.com/questions/28898787/how-to-handle-specific-hostname-like-h-option-in-dockerfile
+*
 
 
 

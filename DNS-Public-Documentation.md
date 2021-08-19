@@ -57,4 +57,4 @@ avec les commandes ```ping <adresse ip>```, ```dig <adresse ip>``` ou ```nslooku
 - nslookup et dig sont similaires mais dig montre beaucoup plus d'informations (à utiliser de préférence plutôt que le nslookup).
 
 # Responsable
-Gaëtan : https://youtu.be/3rYzP_8mFFg
+Gaëtan : https://youtu.be/3rYzP_8mFFg ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/Ee2Zf-_FONhFjPxryNIAKsYB2qsXQZ7Y_wGWiVXLxHdzKA?e=tjBvv1)

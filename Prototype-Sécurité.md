@@ -6,7 +6,7 @@
 # Contre-mesures
 ## Fail2ban
 Fail2ban a été installé sur les deux VPS afin de bloquer les IP qui envoient trop de requêtes sur un court laps de temps.<br>
-Fail2ban est chargé de bloquer les tenatives d'intrusion sur ssh, apache ainsi que voip.<br>
+Fail2ban est chargé de bloquer les tenatives d'intrusion sur SSH, Apache ainsi que VoIP.<br>
 
 ![fail2banconf](https://user-images.githubusercontent.com/50208294/129945960-b4e3c716-c483-4568-87dd-fbe6368e63b9.PNG)
 ![fail2banconf2](https://user-images.githubusercontent.com/50208294/129945989-8f038965-e19d-4758-ac89-edf1aacfd35a.PNG)
@@ -21,7 +21,7 @@ Comme évoqué dans la configuration du prototype, nous avons mis en place un co
 Les comptes root ne peuvent plus se connecter par SSH car nous avons changé dans le fichier `/etc/ssh/sshd_config` le PermitRootLogin.
 
 ## Utilisation des ports
-Afin de limiter les ports ouverts, nous avons utilisés ufw pour ne permettre que les ports nécessaires comme renseignés sur le schéma du protype.<br>
+Afin de limiter les ports ouverts, nous avons utilisé ufw pour ne permettre que les ports nécessaires comme renseignés sur le schéma du protype.<br>
 VPS de Brian : <br>
 
 ![ufwbrian](https://user-images.githubusercontent.com/50208294/129947455-d363728b-663c-46bf-853a-ef7c74593b01.PNG)
@@ -30,7 +30,7 @@ VPS de Gaëtan : <br>
 
 ![ufwgaetan](https://user-images.githubusercontent.com/50208294/129947461-f3be8a98-23b9-4d56-b3ea-1696987eb989.PNG)
 
-Nous pouvons également vérifier cela grace à NMAP avec la commande suivante : `nmap ns.tm1-5.ephec-ti.be`<br>
+Nous pouvons également vérifier cela grâce à NMAP avec la commande suivante : `nmap ns.tm1-5.ephec-ti.be`<br>
 ![namaptm1](https://user-images.githubusercontent.com/50208294/129947886-1289e67a-9a40-47f0-8511-e2d7736e011c.PNG)
 
 

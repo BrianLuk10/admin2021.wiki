@@ -8,6 +8,7 @@
 * https://en.wikipedia.org/wiki/Classful_network
 * https://en.wikipedia.org/wiki/Private_network
 * https://arstechnica.com/civis/viewtopic.php?f=10&t=1333811
+* https://www.tecmint.com/delete-all-files-in-directory-except-one-few-file-extensions/
 * 
 
 # DNS
@@ -16,6 +17,9 @@
 * http://www.zytrax.com/books/dns/ch4/
 * https://web.archive.org/web/20160328154322/https://brocas.org/blog/post/2006/06/22/14-de-la-securite-d-une-architecture-dns-d-entreprise
 * https://help.ubuntu.com/community/BIND9ServerHowto
+* https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2
+* https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux
+* https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
 * 
 
 
@@ -38,6 +42,13 @@
 * https://web.maths.unsw.edu.au/~lafaye/CCM/courrier-electronique/fonctionnement-mta-mua.htm
 * https://postfix.traduc.org/index.php/BASIC_CONFIGURATION_README.html
 * https://openclassrooms.com/fr/courses/2340511-maitrisez-vos-applications-et-reseaux-tcp-ip/2340656-maitrisez-le-protocole-smtp
+* https://www.acronis.com/fr-fr/articles/telnet/
+* https://www.wistee.fr/installer-ssl/activer-ssl-postfix.html
+* https://forums.cpanel.net/threads/spam-assassin-log-file.601147/
+* https://www.malekal.com/installer-configurer-spamassassin-debian/
+* https://www.linode.com/docs/guides/email-with-postfix-dovecot-and-mysql/
+* https://www.digitalocean.com/community/tutorials/how-to-set-up-a-postfix-e-mail-server-with-dovecot
+ 
 
 # BDD
 * https://phoenixnap.com/kb/mysql-docker-container

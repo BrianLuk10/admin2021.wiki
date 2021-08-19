@@ -11,4 +11,4 @@ Le site b2b se connecte à la base de données et communique avec celle-ci. Des 
 - mdp : JBjouetsbroze
 
 # Responsable
-Gaëtan : https://youtu.be/ZTqO4SCQaZQ
+Gaëtan : https://youtu.be/ZTqO4SCQaZQ ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EX623EA9AgRBuk4F6KJhtaIBLHEf8Ah9pyIJ-tXENljJfA?e=dTiwbS)

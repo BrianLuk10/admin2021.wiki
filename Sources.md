@@ -1,7 +1,7 @@
 # VPS
 * https://devops.ionos.com/tutorials/use-ssh-keys-with-putty-on-windows/
 * https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/
-*cxcx
+*
 
 
 # Prototype
@@ -37,7 +37,7 @@
 * https://www.atlantic.net/vps-hosting/how-to-set-up-fully-featured-mail-server-with-postfix-dovecot-and-roundcube-on-ubuntu-18-04/#:~:text=By%20default%2C%20Postfix%20is%20the,to%20and%20from%20local%20mailboxes.
 * https://web.maths.unsw.edu.au/~lafaye/CCM/courrier-electronique/fonctionnement-mta-mua.htm
 * https://postfix.traduc.org/index.php/BASIC_CONFIGURATION_README.html
-* 
+* https://openclassrooms.com/fr/courses/2340511-maitrisez-vos-applications-et-reseaux-tcp-ip/2340656-maitrisez-le-protocole-smtp
 
 # BDD
 * https://phoenixnap.com/kb/mysql-docker-container

@@ -71,5 +71,5 @@ Les ports ouverts sur les différents VPS sont :
 Afin de faciliter le déploiement en usine, un maximum de services sera dockerisé pour pouvoir les déployer en une ligne de commande.
 
 # Responsable
-Gaëtan : https://youtu.be/C5K_CMHEx6w
+Gaëtan : https://youtu.be/C5K_CMHEx6w ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/ERQYOmjoQsNIir7dzyRzGMYBEgFRpOxxQjA5BJYt_Y_xBg?e=AUNfp2)
 

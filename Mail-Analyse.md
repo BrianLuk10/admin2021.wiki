@@ -77,7 +77,7 @@ La combinaison des deux serveurs, Postfix pour le SMTP et l'envoi de mail et Dov
 
 
 # Responsable
-Gaëtan : https://youtu.be/um_Lta7M8eg
+Gaëtan : https://youtu.be/um_Lta7M8eg ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EchucJ12kQxFvXC9TGWf0AUBcGaBnMVxgUSBtGteKoYUnw?e=0KuYHI)
 
 
 

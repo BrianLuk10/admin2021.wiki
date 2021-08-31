@@ -22,26 +22,26 @@ Le principe est d'utiliser une base de données mal sécurisée soit par l'utili
 # Sécurités mises en place
 
 ## HTTPS
-Les deux sites ont été sécurisés via certbot afin d'obtenir des certificats HTTPS et ainsi crypter les informations qui sont échangées entre le client et le serveur. Cela permet d'éviter les attaques de type Man in the middle.<br>
+Les deux sites ont été sécurisés via Certbot afin d'obtenir des certificats HTTPS et ainsi crypter les informations qui sont échangées entre le client et le serveur. Cela permet d'éviter les attaques de type Man in the middle.<br>
 De plus, afin d'éviter des échanges en HTTP, les sites redirigent le traffic en HTTPS.<br>
 
 
-Pour configurer certbot, celui-ci a été installé directement dans le docker via la commande `apt-get install certbot python3-certbot-apache`.<br>
-Ensuite pour configurer certbot, cela se fait presque automatiquement lorsque l'on lance certbot `certbot --apache`. Il faut introduire l'email du responsable, dans ce cas-ci 'he201732@students.ephec.be', acceptez les conditions de certbot. Certbot va trouver les deux sites qu'il doit sécuriser. <br>
+Pour configurer Certbot, celui-ci a été installé directement dans le docker via la commande `apt-get install certbot python3-certbot-apache`.<br>
+Ensuite pour configurer Certbot, cela se fait presque automatiquement lorsque l'on lance Certbot `certbot --apache`. Il faut introduire l'email du responsable, dans ce cas-ci 'he201732@students.ephec.be', acceptez les conditions de Certbot. Certbot va trouver les deux sites qu'il doit sécuriser. <br>
 ![certbot1](https://user-images.githubusercontent.com/50208294/131486964-2d46e4d0-69ae-4f9a-b47c-269a7814c7f0.PNG)
 <br>
 Une fois cette opération réalisée, on peut voir que nos sites sont désormais avec un certificat SSL.<br>
 ![certbotsites](https://user-images.githubusercontent.com/50208294/131487311-e0404645-20f7-4440-bf7c-f5966b8a65cc.PNG)
 <br>
-Il faut cependant tenir compte que ces certificats ne sont valabes que 90 jours et qu'ils doivent être renouvelé passé ce délai. De plus, certbot modifie les fichiers afin que le traffic HTTP soit redirigé vers HTTPS automatiquement.<br>
+Il faut cependant tenir compte que ces certificats ne sont valabes que 90 jours et qu'ils doivent être renouvelés passé ce délai. De plus, Certbot modifie les fichiers afin que le traffic HTTP soit redirigé vers HTTPS automatiquement.<br>
 ![certbotb2l](https://user-images.githubusercontent.com/50208294/131487772-a7982a5c-34ab-4626-b4ac-81ffe5d74a00.PNG)
 ![certbotb2bssl](https://user-images.githubusercontent.com/50208294/131487775-1e059a24-0ccb-432d-ac2b-e8de59d00ca7.PNG)
 <br>
 
 
 ## Utilisation de PDO_mysql
-Ce pilote va créer une couche d'abstraction entre le formulaire et la base de données, ce qui va permettre d'éviter les injections SQL. PDO mysql va protéger des injections en ne prennant pas directement en compte ce qui a été introduit par l'utilisateur mais en validant les données, en préparant la requete et puis en liant les 2.<br>
-Les résultats de la requêtes sont ensuite parcouru par le code PHP pour comparer le hash des mots de passes.<br>
+Ce pilote va créer une couche d'abstraction entre le formulaire et la base de données, ce qui va permettre d'éviter les injections SQL. PDO mysql va protéger des injections en ne prenant pas directement en compte ce qui a été introduit par l'utilisateur mais en validant les données, en préparant la requete et puis en liant les 2.<br>
+Les résultats de la requête sont ensuite parcourus par le code PHP pour comparer le hash des mots de passes.<br>
 ![php](https://user-images.githubusercontent.com/50208294/131489352-657d560f-d7ad-4e22-a3af-34351cb25481.PNG)
 
 

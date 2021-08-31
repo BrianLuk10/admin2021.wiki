@@ -55,6 +55,14 @@ bantime  = 360m
 - `maxretry` nombre de tentative de connexion, içi 3.
 - `bantime` temps de bannissement, içi 360 minutes donc 6 heures. 
 
+![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/commande%20fail2ban.png)
+
+les différentes commandes pour fail2ban : 
+
+- `service fail2ban status` pour voir si fail2ban tourne
+- `fail2ban-client status` pour voir les jails actifs
+- `fail2ban-client status <nom du jail>` voir les adresses ip bannis par ce jail
+
 
 # Responsable 
 Brian : https://youtu.be/UBAZbOisy6o

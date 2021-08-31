@@ -1,6 +1,26 @@
 # Sécurité
 
-Changer le port 5060 à 5082
+## type d'attaque sur la VoIP
+
+- DoS (deny of service) : attaque qui s'addresse à tous outils informatisé, le but est de rendre le service VoIP hors d'usage, l'attaquant crée un bot qui va appeler puis couper le service VoIP pour qu'elle soit submergé d'appel qui le rendra hors service.
+
+- malware et virus : endommage tout le système si celle-ci est mal sécuriser, elle permet entre autre de voler des données et avoir accès à des informations non autorisées.
+
+- les écoutes non autorisées (man in the middle) : attaque où le hacker se trouve entre les 2 machines communicantes et peut écouter les informations qui circulent. 
+
+## contre mesure des types d'attaque identifié
+
+- Pour gérer le DoS, on peut mettre en place des protocoles de sécuriter comme SBC (Session Border Controller) qui va gérer le traffic des appels pour éviter tout surcharge.
+
+- Pour gérer les virus, c'est de mettre en place des firewalls, elle permettent de garantir intégrité du système VoIP, elle filtre les information et détecte les comportement inhabituels.
+
+- Pour gérer les écoutes, on peut crypter les données et les voix des appels VoIP avec TLS qui permet de sécuriser le trafic ou utiliser un VPN qui fournit un tunnel sécurisé et crypté.
+
+## solution mise en place
+
+1. Changer le port 5060 à 5082
+
+2. Installation de fail2ban qui permet de restreindre l'accès, cela limite les risques d'intrusion suite à une limitation de connexion en bannissent les adresses ip qui tentent de se connecter à répétition.
 
 Installer Fail2ban sur Asterix, fail2ban va s'inspirer des logs d'asterix, si elle recoit trop de réponse, celui-ci bloque l'ip de la personne qui essaye de rentrer.
 

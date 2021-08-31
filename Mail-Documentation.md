@@ -41,6 +41,8 @@ ou
 
  `# echo "<Le contenu du mail>" | mail -s "<sujet>" user@monDomaine.com`
 
+Pour changer les comptes utilisateurs, on utilise la commande `su - <nom de l'utilisateur>`
+
 Les mails sont stocké dans le dossier `Maildir/new/` de l'utilisateur, pour les lire, utiliser la commande `sudo cat <chiffre>.<nom de domaine>`
 
 ![](https://github.com/BrianLuk10/admin2021/blob/main/Documents/wiki/preuve%20mail%201.png)

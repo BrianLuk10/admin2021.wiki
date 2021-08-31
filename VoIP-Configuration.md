@@ -57,6 +57,6 @@ Dans notre cas, nous avons autorisé le transfert d'appel.
 # Responsable
 Gaëtan : https://youtu.be/0UXeHAzav0M ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/EdwzfAficN1Hq7TPEfkXl6EBGZcCJQuhcjr0oX6vsxxcMQ?e=h7beL7) <br>
 Suite au changement de port dans sip.conf la voip est de nouveau fonctionnelle : https://youtu.be/QzywgV7dnnA ou [Onedrive](https://ephec-my.sharepoint.com/:v:/g/personal/he201732_students_ephec_be/ESMF71fdB5RLh7U6I7v0zLkBHzKH5dy5sLNnk7yXPxlCyw?e=Q7sLt9)<br>
-Preuve de redirection des appels vers le directeur ainsi que sonenr sur un service : https://youtu.be/s4oVDWGTKv4
+Preuve de redirection des appels vers le directeur ainsi que sonner sur un service : https://youtu.be/s4oVDWGTKv4
 
 

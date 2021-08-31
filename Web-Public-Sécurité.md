@@ -40,11 +40,16 @@ Il faut cependant tenir compte que ces certificats ne sont valabes que 90 jours 
 
 
 ## Utilisation de PDO_mysql
-Ce pilote va créer une couche d'abstraction entre le formulaire et la base de données, ce qui va permettre d'éviter les injections SQL.
+Ce pilote va créer une couche d'abstraction entre le formulaire et la base de données, ce qui va permettre d'éviter les injections SQL. PDO mysql va protéger des injections en ne prennant pas directement en compte ce qui a été introduit par l'utilisateur mais en validant les données, en préparant la requete et puis en liant les 2.<br>
+Les résultats de la requêtes sont ensuite parcouru par le code PHP pour comparer le hash des mots de passes.<br>
+![php](https://user-images.githubusercontent.com/50208294/131489352-657d560f-d7ad-4e22-a3af-34351cb25481.PNG)
+
 
 ## Mise en place de Fail2ban
 Cela fait également partie de la sécurisation du prototype.<br>
-Fail2ban va permettre, quand il est activé pour Apache, de blacklister une adresse ip pendant un temps donné. Dans notre cas, la configuration pour les attaques sur Apache est configurée pour qu'en cas de trop nombreuses requêtes sur une courte période, l'adresse ip soit bannie.
+Fail2ban va permettre, quand il est activé pour Apache, de blacklister une adresse ip pendant un temps donné. Dans notre cas, la configuration pour les attaques sur Apache est configurée pour qu'en cas de trop nombreuses requêtes (10) sur une courte période, l'adresse ip soit bannie.<br>
+![fail2banpache](https://user-images.githubusercontent.com/50208294/131490858-eda67e0f-481a-45b7-bdb8-693e737b5c68.PNG)
+
 
 ## Base de données
 La base de données est protégée de trois manières différentes.<br>
